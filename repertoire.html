@@ -31,10 +31,21 @@ a:hover{text-decoration:underline; text-underline-offset:4px}
 a:focus-visible,button:focus-visible{outline:2px solid var(--brand); outline-offset:3px}
 
 body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:30; background:var(--bg)}
-header.site{border-bottom:1px solid var(--line)}
-header.site .wrap{display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:64px; padding-block:10px; flex-wrap:wrap}
-.mark{font-family:var(--serif); font-size:17px; font-weight:500; color:var(--ink)}
-.byjan{font-size:13px; color:var(--muted)}
+.btn{display:inline-block; background:var(--brand); color:var(--brand-ink); font-family:var(--sans);
+  font-weight:500; font-size:15px; padding:14px 28px; border:0; border-radius:0; cursor:pointer}
+.btn:hover{background:var(--brand-deep); text-decoration:none}
+header.site{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:var(--bg); border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex; align-items:center; gap:34px; min-height:76px; flex-wrap:wrap; padding-block:12px}
+.mark{font-family:var(--serif); font-size:19px; font-weight:500; letter-spacing:.01em; color:var(--ink); white-space:nowrap}
+a.mark:hover{text-decoration:none}
+.mark .by{font-family:var(--sans); font-size:11px; font-weight:500; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-left:12px}
+nav.primary{display:flex; gap:26px; flex-wrap:wrap; font-size:14px; font-weight:500; margin-left:auto}
+nav.primary a{color:var(--ink)}
+nav.primary a:hover{color:var(--brand); text-decoration:none}
+nav.primary a[aria-current="page"]{color:var(--brand)}
+header.site .btn{padding:11px 20px; font-size:13.5px}
+@media (min-width:900px) and (max-width:1100px){ header.site .wrap{gap:24px} nav.primary{gap:15px} }
+@media (max-width:899px){ nav.primary{gap:6px 18px} }
 
 .hero{padding-block:clamp(56px,8vw,100px) clamp(28px,4vw,48px)}
 .hero h1{font-size:clamp(44px,7vw,84px); line-height:1.03; max-width:14ch; margin-bottom:22px}
@@ -63,17 +74,36 @@ header.site .wrap{display:flex; align-items:center; justify-content:space-betwee
 .card .ex p{font-size:14px; line-height:1.55}
 .card .rooms{font-size:12px; color:var(--muted); margin-top:14px}
 
-footer.site{background:var(--surface); color:var(--muted); font-size:13.5px; border-top:1px solid var(--line); padding-bottom:env(safe-area-inset-bottom,0px)}
-footer.site .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding-block:28px}
-footer.site a{color:var(--brand)}
+footer.site{background:var(--surface); color:var(--muted); border-top:1px solid var(--line);
+  padding-bottom:env(safe-area-inset-bottom, 0px)}
+footer.site .wrap{padding-block:64px 40px}
+.footgrid{display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:clamp(28px,4vw,64px)}
+@media (max-width:760px){ .footgrid{grid-template-columns:1fr 1fr} }
+@media (max-width:480px){ .footgrid{grid-template-columns:1fr} }
+footer h4{font-size:12px; letter-spacing:.16em; text-transform:uppercase; font-weight:500; color:var(--muted); margin-bottom:16px}
+footer ul{list-style:none; padding:0; font-size:14.5px}
+footer li{margin-bottom:10px}
+footer a{color:var(--ink)}
+footer a:hover{color:var(--brand)}
+.footbase{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; font-size:13px;
+  border-top:1px solid var(--line); margin-top:52px; padding-top:26px}
 </style>
 </head>
 <body>
 
 <header class="site">
   <div class="wrap">
-    <div class="mark">Working Title</div>
-    <span class="byjan">The Repertoire — the instruments of Jan Sipsma's practice</span>
+    <a class="mark" href="index.html">Working Title<span class="by">Jan Sipsma</span></a>
+    <nav class="primary">
+      <a href="index.html#notes">Field Notes</a>
+      <a href="index.html#podcasts">Podcasts</a>
+      <a href="index.html#instruments">The Symphony</a>
+      <a href="repertoire.html" aria-current="page">The Repertoire</a>
+      <a href="index.html#rooms">The Rooms</a>
+      <a href="index.html#mid">Mid</a>
+      <a href="index.html#jan">Jan</a>
+    </nav>
+    <a class="btn" href="index.html#organizations">Work with Jan</a>
   </div>
 </header>
 
@@ -111,8 +141,41 @@ footer.site a{color:var(--brand)}
 
 <footer class="site">
   <div class="wrap">
-    <span>Working Title · Jan Sipsma · Kaya Group</span>
-    <span><a href="https://workingtitle.storylab.tv" target="_blank" rel="noopener">The notes, the shows, the practice →</a></span>
+    <div class="footgrid">
+      <div>
+        <div class="mark">Working Title</div>
+        <p style="font-size:14px; max-width:34ch; margin-top:14px">A way of listening, from Jan Sipsma and the Kaya Group.</p>
+      </div>
+      <div>
+        <h4>Listen</h4>
+        <ul>
+          <li><a href="index.html#notes">Field Notes</a></li>
+          <li><a href="index.html#podcasts">Between the Beats</a></li>
+          <li><a href="index.html#podcasts">Unstuck</a></li>
+          <li><a href="index.html#mid">Mid — the book</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>The Symphony</h4>
+        <ul>
+          <li><a href="https://jminor.storylab.tv" target="_blank" rel="noopener">J Minor — the first hearing</a></li>
+          <li><a href="https://jmajor.storylab.tv" target="_blank" rel="noopener">J Major — the second hearing</a></li>
+          <li><a href="repertoire.html">The Repertoire</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Work with Jan</h4>
+        <ul>
+          <li><a href="index.html#organizations">For organizations</a></li>
+          <li><a href="index.html#rooms">The rooms</a></li>
+          <li><a href="index.html#enquiry">Enquiries</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footbase">
+      <span>Working Title · Jan Sipsma · Kaya Group</span>
+      <span>prototype</span>
+    </div>
   </div>
 </footer>
 
