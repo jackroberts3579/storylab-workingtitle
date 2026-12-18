@@ -127,8 +127,8 @@ p, li, dd, .stmt, .q{text-wrap:pretty}
 <section class="hero">
   <div class="wrap">
     <div class="eyebrow">The Repertoire · a free library of tools and exercises</div>
-    <h1>Every tool, on the shelf.</h1>
-    <p>The highest-leverage skill in leadership is thinking about your thinking. Psychologists call it metacognition. These are the tools organizational psychologist Jan Sipsma has used for thirty years to build that muscle. Each card is drawn to travel. Save the image, copy the caption, post it where your people will see it. Take it, run it, teach it onward.</p>
+    <h1>Tools and exercises for leaders.</h1>
+    <p>These are twelve tools that organizational psychologist Jan Sipsma uses with leaders. Each one helps you think about your own thinking, which psychologists call metacognition. Every card has a short explanation, an example and an exercise. Save the image or copy the caption to share a tool with your team.</p>
     <div class="brandmark" aria-hidden="true">
       <svg viewBox="0 0 260 72">
         <g stroke="var(--line)" stroke-width="1.1">
@@ -159,8 +159,8 @@ p, li, dd, .stmt, .q{text-wrap:pretty}
 <section class="credits" id="credits">
   <div class="wrap">
     <div class="eyebrow">Sources and credits</div>
-    <h2>Whose work this draws on.</h2>
-    <p class="lede">Working Title stands on the work of many people. These are the sources behind the tools on this shelf, with the credit each one is owed. If something here needs correcting, <a href="index.html#enquiry">tell us</a>.</p>
+    <h2>The work these tools draw on.</h2>
+    <p class="lede">The tools in The Repertoire draw on the work of other people. These are the sources. If something here needs correcting, please <a href="index.html#enquiry">tell us</a>.</p>
     <dl>
       <dt>The Ladder of Inference</dt>
       <dd>Drawing on Argyris, Putnam and Smith (1985) and The Fifth Discipline Fieldbook (1994).
@@ -321,11 +321,11 @@ const DIAG = {
     const y=420, xs=[150,430,710], w=220;
     xs.forEach((x,i)=>{ dline(ctx,x,y,x+w,y); if(i<2) arrow(ctx,x+w+34,y,0,C.muted); });
     mono(ctx,"transactional",xs[0]+w/2,y+52,{size:21});
-    mono(ctx,"trades information",xs[0]+w/2,y-34,{size:17});
+    mono(ctx,"exchange information",xs[0]+w/2,y-34,{size:17});
     mono(ctx,"positional",xs[1]+w/2,y+52,{size:21});
-    mono(ctx,"trades power",xs[1]+w/2,y-34,{size:17});
+    mono(ctx,"defend views",xs[1]+w/2,y-34,{size:17});
     mono(ctx,"transformational",xs[2]+w/2,y+52,{size:21,col:C.ink});
-    mono(ctx,"trades energy",xs[2]+w/2,y-34,{size:17});
+    mono(ctx,"work it out together",xs[2]+w/2,y-34,{size:17});
     dot(ctx,xs[2]+w,y,8,C.brand);
   },
   costly(ctx){
@@ -421,77 +421,77 @@ const DIAG = {
 /* ---------- the twelve tools ---------- */
 const DATA=[
  {f:"thinking",slug:"ladder-of-inference",d:"ladder",
-  t:"The Ladder of Inference", s:"for the story you built in seconds",
-  def:"Seven rungs between what happened and what you did about it. Most of us climb the whole ladder in a heartbeat — and live at the top.",
-  field:"A colleague yawns in your meeting. Three rungs later he opposes your progress. Nothing happened except a yawn.",
-  ex:"Take one charged conclusion you reached this week and walk it back down, rung by rung, in writing. Circle the rung where you left the observable data. That rung is where your next conversation starts.",
-  rooms:"Serves every movement · The Major Chord, note i", credit:"Drawing on Argyris, Putnam and Smith (1985) and The Fifth Discipline Fieldbook (1994)."},
+  t:"The Ladder of Inference", s:"for checking a conclusion before you act on it",
+  def:"We see something, give it a meaning and act on that meaning, often within seconds. The ladder slows those steps down so you can see where you left the facts behind.",
+  field:"A colleague yawns while you are presenting. Within a minute you have decided he is against your plan. All that happened was a yawn.",
+  ex:"Take one conclusion you reached this week that you felt strongly about. Write down what you saw or heard, then what you assumed, then what you concluded. Start your next conversation with what you saw or heard.",
+  rooms:"For every movement · The Major Chord, note i", credit:"Drawing on Argyris, Putnam and Smith (1985) and The Fifth Discipline Fieldbook (1994)."},
  {f:"thinking",slug:"knower-learner",d:"hats",
-  t:"Knower / Learner", s:"for the hat you wear into the room",
-  def:"Two hats, one choice per conversation. “Yes, but…” closes the room. “Tell me more…” opens it. You can hear the hat before you feel it — and so can everyone else.",
-  field:"You can hear the hat before you feel it. So can everyone else in the room.",
-  ex:"In one meeting, keep a two-column tally of your own sentences: Knower phrases left, Learner phrases right. Don't change anything — just count. The count changes you by Thursday.",
-  rooms:"Serves every movement · The Major Chord, note i", credit:"Drawing on Fred Kofman, Conscious Business (2006)."},
+  t:"Knower / Learner", s:"for noticing how you go into a hard conversation",
+  def:"A knower goes into a conversation to be right. A learner goes in to find out. A knower says “Yes, but”. A learner says “Tell me more”.",
+  field:"Other people usually notice which one you are before you do.",
+  ex:"In one meeting this week, keep a tally of your own sentences in two columns, knower on the left and learner on the right. Change nothing for now. Look at the count afterwards.",
+  rooms:"For every movement · The Major Chord, note i", credit:"Drawing on Fred Kofman, Conscious Business (2006)."},
  {f:"thinking",slug:"victim-player",d:"seat",
-  t:"Victim / Player", s:"for the seat you take on the facts",
-  def:"“It's out of my hands” and “What could I do differently” describe the same Monday. Same facts, different seat — and only one of the seats has a steering wheel.",
-  field:"When you plant lettuce and it does not grow, you don't blame the lettuce. You look into the reasons. You never blame the lettuce.",
-  ex:"Find three Victim sentences you said out loud this week — your team can quote them back if you ask. Rewrite each as a Player sentence. Say the new ones where the old ones were said.",
-  rooms:"Squeezed Middle, first · The Major Chord, note i", credit:"Drawing on Fred Kofman (2006). The lettuce line paraphrases Thich Nhat Hanh, Peace Is Every Step (1991)."},
+  t:"Victim / Player", s:"for seeing your own part in a problem",
+  def:"“It's out of my hands” is how a victim describes a situation. “What could I do differently?” is how a player describes the same one. The facts are the same, and the player has something to do next.",
+  field:"When you plant lettuce and it does not grow well, you do not blame the lettuce. You look for the reasons.",
+  ex:"Write down three things you said this week that put a problem out of your hands. Rewrite each one as something you could do. Say the new version to the same people.",
+  rooms:"Most useful in The Squeezed Middle · The Major Chord, note i", credit:"Drawing on Fred Kofman (2006). The lettuce line paraphrases Thich Nhat Hanh, Peace Is Every Step (1991)."},
  {f:"relating",slug:"trust-grid",d:"venn",
-  t:"The Trust Grid", s:"for the plank you never inspect",
-  def:"Trust is judged on three materials — ability, integrity, benevolence. It rarely breaks where you are strong. It breaks at the plank you never inspect.",
-  field:"Bad news arriving late is not a communication problem. It is a benevolence reading.",
-  ex:"Map your three most consequential working relationships against A, I, and B — a score out of ten for each material. Then pick one trust destroyer to retire and one builder to run for a fortnight.",
-  rooms:"Serves every movement · The Major Chord, note iii", credit:"A Kaya visualization drawing on Mayer, Davis and Schoorman (1995)."},
+  t:"The Trust Grid", s:"for working out where trust is thin",
+  def:"People decide whether to trust you on three things: your ability, your integrity and your benevolence, which means having their interests at heart. Trust is usually weakest in the one you attend to least.",
+  field:"When people bring you bad news late, they may be unsure how you will treat them for it.",
+  ex:"Take your three most important working relationships and score each one out of ten for ability, integrity and benevolence. Choose one thing you do that damages trust and stop doing it. Choose one thing that builds trust and do it for two weeks.",
+  rooms:"For every movement · The Major Chord, note iii", credit:"A Kaya visualization drawing on Mayer, Davis and Schoorman (1995)."},
  {f:"relating",slug:"three-kinds-of-conversation",d:"steps",
-  t:"Three Kinds of Conversation", s:"for what a meeting is really doing",
-  def:"Transactional trades information. Positional trades power. Transformational trades energy. The room can tell which one you came to do.",
-  field:"Listen to protect, listen to accept or reject, or listen to connect. The room can tell which one you came to do.",
-  ex:"Label your last three significant conversations: transactional, positional, or transformational. Move one of them along by asking a question you do not already have the answer to, and staying for the answer.",
-  rooms:"Serves every movement · The Major Chord, note iv", credit:"Drawing on Judith E. Glaser, Conversational Intelligence (2013)."},
+  t:"Three Kinds of Conversation", s:"for knowing what kind of conversation you are in",
+  def:"In a transactional conversation people exchange information. In a positional one they defend their views. In a transformational one they work something out together.",
+  field:"You can listen to protect yourself, listen to judge, or listen to connect. The other person can usually tell which.",
+  ex:"Think of your last three important conversations and name the kind each one was. In your next one, ask a question you do not know the answer to, and wait for the whole answer.",
+  rooms:"For every movement · The Major Chord, note iv", credit:"Drawing on Judith E. Glaser, Conversational Intelligence (2013)."},
  {f:"relating",slug:"five-costly-conversations",d:"costly",
-  t:"The Five Costly Conversations", s:"for the one you're not having",
-  def:"A difficult peer. A problem about to blow. A colleague not pulling their weight. A boss who crosses the line. Priorities in chaos. Every unheld conversation is already on the invoice.",
-  field:"With enough safety, everything is discussable. Speaking up does not equal losing a friend — that belief was installed young, and it is wrong.",
-  ex:"Name the one you are not having. Price it — what it costs the work per week, in rework, silence, or churn. Then book it inside seven days, and open with the observable data, not the conclusion.",
-  rooms:"Squeezed Middle and Peer, first · The Major Chord, note iv", credit:""},
+  t:"The Five Costly Conversations", s:"for the conversation you keep putting off",
+  def:"Five conversations get put off more than any others. They are with a difficult peer, about a problem that is about to get worse, with a colleague who is not pulling their weight, with a boss who crosses the line, and about priorities that keep changing.",
+  field:"Most people can talk about almost anything when they feel safe. Raising a concern rarely costs the relationship, even though many of us expect it to.",
+  ex:"Name the conversation you are avoiding. Work out what it costs each week in rework, silence or people leaving. Book it within seven days, and begin with what you have seen or heard.",
+  rooms:"Most useful in The Squeezed Middle and for The Peer · The Major Chord, note iv", credit:""},
  {f:"structure",slug:"your-part",d:"strata",
   t:"Your Part", s:"for the work only your role can do",
-  def:"Every instrument has its own sound and its own part. A role is the same, and each one looks a different distance ahead. Play your team's part and yours goes unplayed.",
-  field:"Dipping down feels like helping. It is doing your people's work while yours goes undone, and it crowds the people whose work it was.",
-  ex:"List everything you touched this week with its by-when beside it. Mark what someone on your team could have carried. Hand one of those back per day, with the commission it deserves.",
-  rooms:"Peer and Successor, first · The Major Chord, note ii", credit:"Drawing on the work of Elliott Jaques and Gillian Stamp."},
+  def:"Jan compares roles to instruments. Each has its own sound and its own part to play. Your part is the work that looks furthest ahead, and it goes undone when you are busy doing your team's.",
+  field:"Doing your team's work for them feels like helping. It leaves your own work undone and gives them less room to do theirs.",
+  ex:"List what you worked on this week and when each item is due. Mark the ones someone on your team could have done. Hand one back each day, and agree what you expect when you do.",
+  rooms:"Most useful for The Peer and The Successor · The Major Chord, note ii", credit:"Drawing on the work of Elliott Jaques and Gillian Stamp."},
  {f:"structure",slug:"need-plan-work-deliver",d:"loop",
-  t:"Need · Plan · Work · Deliver", s:"for teams, not reporting lines",
-  def:"A team is commissioned, or it is only a reporting line. Ask each person why the team exists. Count the different answers. That number is your real agenda.",
-  field:"Ask each person on your team why the team exists. Count the different answers. That number is your real agenda.",
-  ex:"Run one commissioning conversation out loud: “What do our stakeholders require of us?” — answered by the team, not for it. Write the sentence you converge on where the team can see it for a month.",
-  rooms:"Organization, first · The Major Chord, note v", credit:"Informed by Peter Hawkins, Leadership Team Coaching (2021)."},
+  t:"Need · Plan · Work · Deliver", s:"for getting a team clear on what it is for",
+  def:"A team works in four stages. It finds out what is needed, plans, does the work and delivers. Many teams skip the first stage, so begin by asking what the people you serve need from you.",
+  field:"Ask each person on your team, separately, why the team exists. If you hear several different answers, start there.",
+  ex:"At your next team meeting ask one question, “What do the people we serve need from us?”, and let the team answer it. Write the answer you agree on where everyone can see it for a month.",
+  rooms:"Most useful for The Organization · The Major Chord, note v", credit:"Informed by Peter Hawkins, Leadership Team Coaching (2021)."},
  {f:"structure",slug:"leading-through-the-turn",d:"triangle",
-  t:"Leading Through the Turn", s:"for change people can actually follow",
-  def:"In change, people need three things in balance — information, emotion, direction. Most change runs on information alone. Resistance is data; read it as disloyalty and you lose both.",
-  field:"Resistance is data. Read it as disloyalty and you lose both the data and the person.",
-  ex:"Map your team against the turn you are in: who needs more information, who needs their weather acknowledged, who needs a direction and a date. Give each person the one they are missing.",
-  rooms:"Organization and Middle · The Major Chord, note vi", credit:""},
+  t:"Leading Through the Turn", s:"for leading people through a change",
+  def:"During a change people need three things from their leader. They need information about what is happening, room for how they feel about it, and direction on what to do next. Many leaders give only the first.",
+  field:"When people resist a change they are telling you something. Ask what it is before you decide they are being difficult.",
+  ex:"List the people affected by a change you are leading. Beside each name, write whether they most need information, acknowledgement or direction. Give each person the one they are missing.",
+  rooms:"Most useful for The Organization and The Squeezed Middle · The Major Chord, note vi", credit:""},
  {f:"wellbeing",slug:"challenges-and-demands",d:"balance",
-  t:"Challenges & Demands", s:"for the account you're overdrawing",
-  def:"Wellbeing is a working balance: demands on one side, resources on the other. Capacity is not a trait. It is an account — and it can run quietly overdrawn for years.",
-  field:"The idealist's exits are burning out and selling out. The third door is carrying ideals on structure instead of willpower.",
-  ex:"Draw the two-column week: every demand on the left, every resource that actually renews you on the right. Most leaders find the right column fits in the margin. Move one line before Friday.",
-  rooms:"Squeezed Middle, first · The Major Chord, note vii", credit:"Kaya’s own."},
+  t:"Challenges & Demands", s:"for checking whether your workload is sustainable",
+  def:"Wellbeing at work is a balance between the demands on you and the resources you have to meet them. When demands stay higher than resources for a long time, people wear out, often without noticing.",
+  field:"People who care a great deal about their work often keep going on willpower. Support and structure around the work last longer.",
+  ex:"Draw two columns for this week. List every demand on the left and everything that restores you on the right. If the right column is short, add one thing to it before Friday.",
+  rooms:"Most useful in The Squeezed Middle · The Major Chord, note vii", credit:"Kaya’s own."},
  {f:"wellbeing",slug:"seven-dimensions",d:"radial",
-  t:"The Seven Dimensions", s:"for the person doing the managing",
-  def:"A well being is measurable across seven dimensions. Sustained vitality is the first and meaningful purpose is the seventh. Each is a capability you can practice.",
-  field:"You manage what you measure everywhere else in the building. This is the measure for the person doing the managing.",
-  ex:"Tonight, score yourself one to five across the seven dimensions, fast and honest. Take the quietest score and attach one practice to one existing habit. Re-score in thirty days.",
-  rooms:"Every movement · The Major Chord, note vii · the full assessment runs inside Being A Well Being", credit:"Kaya’s own, from the Being A Well Being programme."},
+  t:"The Seven Dimensions", s:"for looking after the person doing the leading",
+  def:"The Being A Well Being programme measures wellbeing across the seven dimensions shown above. Each one is something you can practise.",
+  field:"Most leaders measure everything at work except how they themselves are doing.",
+  ex:"Score yourself from one to five on each of the seven dimensions. Take your lowest score and attach one small practice to a habit you already have. Score yourself again in thirty days.",
+  rooms:"For every movement · The Major Chord, note vii · the full assessment is part of Being A Well Being", credit:"Kaya’s own, from the Being A Well Being programme."},
  {f:"thinking",slug:"metamusic",d:"staff",
-  t:"Metamusic", s:"for the music beneath the music",
-  def:"Beneath every meeting there is a score — who enters, who rests, who repeats, who never comes in. Hear it, and the room stops being noise. That is metacognition, made audible.",
-  field:"The conductor's real instrument was never the baton. It was the silence between the beats.",
-  ex:"In your next meeting, spend one silent minute listening only to rhythm — not content. Note who carries the melody, who keeps time, whose line never sounds. Open the next meeting by inviting the unplayed instrument in.",
-  rooms:"The practice's own signature · every movement", credit:"Original to Jan Sipsma."}
+  t:"Metamusic", s:"for hearing how a meeting is going",
+  def:"Metamusic is Jan's word for listening to how a meeting is going as well as to what is being said. You notice who speaks first, who repeats themselves, who waits and who never speaks.",
+  field:"The people who say least in a meeting often know something the meeting needs.",
+  ex:"In your next meeting, spend one minute noticing who is speaking and ignoring what they say. Note who leads, who keeps things moving and who has not spoken. At the next meeting, ask the person who did not speak for their view first.",
+  rooms:"For every movement", credit:"Original to Jan Sipsma."}
 ];
 
 const CAT={thinking:"how to think",relating:"how to relate",structure:"how to structure",wellbeing:"how to stay well"};
@@ -526,7 +526,7 @@ DATA.forEach(item=>{
   const card=document.createElement("div");
   card.className="card"; card.dataset.f=item.f; card.id=item.slug;
   card.innerHTML =
-    '<canvas class="plate" width="1080" height="1350" role="img" aria-label="'+item.t+' — '+item.s+'"></canvas>'+
+    '<canvas class="plate" width="1080" height="1350" role="img" aria-label="'+item.t+', '+item.s+'"></canvas>'+
     '<div class="acts"><button type="button" class="save">Save the image</button>'+
     '<button type="button" class="cap">Copy the caption</button></div>'+
     '<p class="field">'+item.field+'</p>'+
@@ -553,8 +553,8 @@ DATA.forEach(item=>{
     const btn=ev.currentTarget;
     const text=item.t+" — "+item.s+".\n\n"+item.def+"\n\n"+item.field+"\n\nRun it this week: "+item.ex+
       (item.credit? "\n\n"+item.credit : "")+
-      "\n\nFrom The Repertoire, Jan Sipsma's open library of leadership tools. Free, on the shelf: working-title.org/repertoire";
-    const done=()=>{ const old=btn.textContent; btn.textContent="Copied. Go post it"; setTimeout(()=>btn.textContent=old,2200); };
+      "\n\nFrom The Repertoire, a free library of leadership tools from Jan Sipsma. working-title.org/repertoire";
+    const done=()=>{ const old=btn.textContent; btn.textContent="Copied"; setTimeout(()=>btn.textContent=old,2200); };
     if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done).catch(()=>fallback()); }
     else fallback();
     function fallback(){

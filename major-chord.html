@@ -192,7 +192,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
   <div class="wrap">
     <div class="eyebrow">The Symphony · The Major Chord · free leadership assessment</div>
     <h1>Where are you in harmony?</h1>
-    <p>The Minor Chord finds your movement. This one listens closer. Twenty-nine statements across seven notes of your leadership. You get your chord, the notes that are already ringing, the discords that may be getting in the way, and a tool for each discord. Built by organizational psychologist Jan Sipsma from thirty years inside real leadership teams.</p>
+    <p>The Major Chord is a longer look at your own leadership. You rate twenty-nine statements about seven areas, which we call notes. Your results show which notes are working well, which may be getting in the way, and a tool for each one that needs attention. It takes about eight minutes. It was written by organizational psychologist Jan Sipsma.</p>
     <div class="meta">
       <span><b>7</b>notes</span>
       <span><b>29</b>statements</span>
@@ -204,7 +204,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
           <line x1="0" y1="12" x2="222" y2="12"/><line x1="0" y1="24" x2="222" y2="24"/><line x1="0" y1="36" x2="222" y2="36"/><line x1="0" y1="48" x2="222" y2="48"/><line x1="0" y1="60" x2="222" y2="60"/>
         </g>
         <text x="88" y="52" font-family="Noto Music" font-size="48" fill="var(--brass)">&#x1D13D;</text>
-        <!-- the repeat sign: play it again in ninety days -->
+        <!-- the repeat sign: take it again in ninety days -->
         <circle cx="232" cy="30" r="2.6" fill="var(--ink)"/>
         <circle cx="232" cy="42" r="2.6" fill="var(--ink)"/>
         <line x1="242" y1="12" x2="242" y2="60" stroke="var(--ink)" stroke-width="1.4"/>
@@ -221,7 +221,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       <span class="bar" aria-hidden="true"><i id="barFill"></i></span>
     </div>
     <div class="shell-body" id="body" aria-live="polite">
-      <noscript><p>The Major Chord runs in the browser. Turn on JavaScript to play it.</p></noscript>
+      <noscript><p>The Major Chord needs JavaScript. Turn it on in your browser to begin.</p></noscript>
     </div>
   </div>
   <p class="fineprint">Your answers are saved without your name, so the practice can learn what leaders are facing. An email address is kept only if you choose to leave one.</p>
@@ -272,61 +272,61 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
 (function(){
   /* Seven notes, four statements each. A statement marked true is worded the other way round and is scored in reverse. */
   const NOTES=[
-    {r:"i.", name:"Mental Models", sub:"How you think. Curious or certain, owning or blaming, and whether your conclusions get checked against the facts.",
+    {r:"i.", name:"Mental Models", sub:"This note is about how you think. It covers staying curious, looking at your own part in a problem, and checking your conclusions against the facts.",
      items:[["In hard conversations, I ask questions before I give my view."],
             ["I say “I don’t know” when I don’t know."],
             ["When results fall short, I examine how my own actions contributed."],
             ["Before I act on a conclusion, I check the facts it rests on."]],
-     hi:"You lead from curiosity, own your part in what happens, and check your conclusions before you act.",
-     lo:"Certainty is doing the thinking. The ladder gets climbed before the facts are in.",
+     hi:"You ask before you assume, you look at your own part in what happens, and you check your conclusions before acting.",
+     lo:"You may be reaching conclusions quickly and acting on them before checking the facts.",
      tool:["The Ladder of Inference","ladder-of-inference"]},
-    {r:"ii.", name:"Your Part", sub:"Every instrument has its own sound and its own part. Whether you play the part only your role can play, and hand the rest over well.",
+    {r:"ii.", name:"Your Part", sub:"This note is about doing the work only your role can do, and handing the rest to your team well.",
      items:[["I spend most of my week on work that only my role can do."],
             ["When I delegate a task, I agree the result I expect."],
             ["When a direct report brings me a problem they own, I help them work out their next step."],
             ["I take over work my direct reports can do without me.", true]],
-     hi:"You play your own part, and the people around you get to play theirs.",
-     lo:"You are playing your team’s part. Yours is waiting, and theirs has less room.",
+     hi:"You spend your time on the work only you can do, and your team has room to do theirs.",
+     lo:"You may be doing work your team could do, which leaves less time for the work only you can do.",
      tool:["Your Part","your-part"]},
-    {r:"iii.", name:"Trust", sub:"Ability, integrity, benevolence. Whether people can rely on your work, your word and your care.",
+    {r:"iii.", name:"Trust", sub:"This note is about whether people can rely on your work, your word and your care for them.",
      items:[["I say so early when I cannot deliver something."],
             ["I do what I said I would do."],
             ["People bring me bad news early."],
             ["When trust is damaged, I wait for it to mend on its own.", true]],
      hi:"People rely on your work and your word, and bad news reaches you early.",
-     lo:"Trust is running on habit. Bad news arrives late, and repair waits for the rupture.",
+     lo:"Bad news may be reaching you late, and damaged trust may be going unrepaired.",
      tool:["The Trust Grid","trust-grid"]},
-    {r:"iv.", name:"Conversations", sub:"Whether the hard ones get held, whether you ask and listen, and whether feedback moves both ways.",
+    {r:"iv.", name:"Conversations", sub:"This note is about having difficult conversations, listening well, and asking for feedback as well as giving it.",
      items:[["I raise a concern with the person directly before I raise it with anyone else."],
             ["I listen for what the other person means before I decide whether I agree."],
             ["I ask my team for feedback on how I lead."],
             ["I put off conversations I expect to be uncomfortable.", true]],
-     hi:"The hard conversations get held, and feedback moves in both directions.",
-     lo:"A hard conversation is going unheld, and it is already being paid for.",
+     hi:"You have the difficult conversations, and feedback moves in both directions.",
+     lo:"There may be a difficult conversation you are putting off.",
      tool:["The Five Costly Conversations","five-costly-conversations"]},
-    {r:"v.", name:"Team", sub:"Need, plan, work, deliver. Whether your team knows what is needed from it, what it is aiming at, and how it delivers.",
+    {r:"v.", name:"Team", sub:"This note is about whether your team knows what is needed from it, has clear goals, and reviews its work.",
      items:[["I ask the people we serve what they need from us."],
             ["I agree clear goals with my team before work starts."],
             ["I review with my team what we learned after a piece of work ends."],
             ["I start team work without clarifying who can make the key decisions.", true]],
-     hi:"Your team knows what is needed from it, and it delivers without you carrying the last mile.",
-     lo:"The team’s purpose and roles are blurred, and delivery rides on you.",
+     hi:"Your team knows what is needed from it and delivers without relying on you to finish the work.",
+     lo:"Your team may be unclear about its purpose or about who decides what, and may be relying on you to finish the work.",
      tool:["Need · Plan · Work · Deliver","need-plan-work-deliver"]},
-    {r:"vi.", name:"Change", sub:"Information, emotion, direction. Whether people get all three from you when things turn.",
+    {r:"vi.", name:"Change", sub:"This note is about leading people through change. It covers what you tell them, how you respond to their reactions, and whether they know what to do next.",
      items:[["When I communicate a change, I explain why it is needed."],
             ["I ask people how a change is affecting them."],
             ["When a change is announced, I clarify what the people affected should do next."],
             ["I leave people to work out what a change means for their responsibilities without discussing it with them.", true]],
      hi:"You give people the reasons, room for their reactions, and a clear next step.",
-     lo:"Change is running on information alone, while emotion and direction go hungry.",
+     lo:"People may be getting the facts about a change without enough attention to how they feel or what to do next.",
      tool:["Leading Through the Turn","leading-through-the-turn"]},
-    {r:"vii.", name:"Wellbeing", sub:"Demands against resources, across the seven dimensions of a well being.",
+    {r:"vii.", name:"Wellbeing", sub:"This note is about whether you have what you need to meet the demands of your work, and whether you are looking after yourself.",
      items:[["I have the resources I need to meet the demands of my work."],
             ["My work serves a purpose I care about."],
             ["I have people at work I can rely on."],
             ["I cut short my rest so I can keep working.", true]],
-     hi:"Demands and resources are in honest balance, and you protect what renews you.",
-     lo:"Demands are outrunning resources. Energy is being spent faster than it comes back.",
+     hi:"You have what you need to meet the demands of your work, and you protect your rest.",
+     lo:"The demands on you may be greater than the resources you have to meet them.",
      tool:["Challenges & Demands","challenges-and-demands"]}
   ];
   const WORDS=["Rarely true","Seldom true","True about half the time","Often true","Consistently true"];
@@ -347,9 +347,9 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     fill.style.width="0%";
     body.innerHTML=
       '<div class="intro">'+
-      '<h2>Seven notes, then your chord.</h2>'+
-      '<p>Answer for your working life as it is this quarter. Rarely true sits on the left, consistently true on the right. There are four statements for each note and one last question at the end.</p>'+
-      '<p>Go with your first honest answer. Your chord shows the moment you finish.</p>'+
+      '<h2>Before you start</h2>'+
+      '<p>Answer for your work as it has been over the last three months. For each statement choose a number from 1, rarely true, to 5, consistently true. There are four statements for each of the seven notes and one final question.</p>'+
+      '<p>Your first answer is usually the most accurate. You will see your results as soon as you finish.</p>'+
       '<button class="btn" type="button" id="beginBtn">Begin</button>'+
       '</div>';
     document.getElementById("beginBtn").addEventListener("click",()=>{ m=0; renderNote(); top(); });
@@ -401,7 +401,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       body.appendChild(btn);
     });
     const foot=document.createElement("div"); foot.className="steps opt-foot";
-    foot.innerHTML='<button class="back" type="button" id="skipBtn">I’m not sure. Show me my chord</button><button class="back" type="button" id="backBtn">Back a note</button>';
+    foot.innerHTML='<button class="back" type="button" id="skipBtn">I’m not sure. Show me my results</button><button class="back" type="button" id="backBtn">Back a note</button>';
     body.appendChild(foot);
     document.getElementById("skipBtn").addEventListener("click",()=>{ pick=null; m=8; renderChord(); top(); });
     document.getElementById("backBtn").addEventListener("click",()=>{ m=6; renderNote(); top(); });
@@ -415,10 +415,10 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     });
   }
 
-  function toolLink(n){ return '<a class="textlink" href="repertoire.html#'+n.tool[1]+'">The tool for it: '+esc(n.tool[0])+'</a>'; }
+  function toolLink(n){ return '<a class="textlink" href="repertoire.html#'+n.tool[1]+'">A tool for this: '+esc(n.tool[0])+'</a>'; }
 
   function renderChord(){
-    count.textContent="Your chord";
+    count.textContent="Your results";
     fill.style.width="100%";
     const scores=scoreAll();
     const idx=scores.map((s,i)=>[s,i]).sort((a,b)=> b[0]-a[0] || a[1]-b[1]);
@@ -428,7 +428,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
 
     let html='<div class="report">'+
       '<h2>Your Major Chord</h2>'+
-      '<p class="lede">Seven notes, played back from your twenty-eight answers. A useful starting point for your own reflection.</p>'+
+      '<p class="lede">These are your scores for the seven notes, out of 100. Treat them as a starting point for your own reflection.</p>'+
       '<ul class="profile">';
     NOTES.forEach((n,i)=>{
       html+='<li><span class="nm"><i>'+n.r+'</i>'+esc(n.name)+'</span>'+
@@ -437,7 +437,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     });
     html+='</ul>'+
       '<div class="chordline">'+hi.map(i=>esc(NOTES[i].name)).join('<span class="dotsep">·</span>')+'</div>'+
-      '<p class="muted" style="font-size:14.5px">Your chord. The three notes ringing clearest right now.</p>'+
+      '<p class="muted" style="font-size:14.5px">Your chord is your three highest notes.</p>'+
       '<div class="reads">'+
       '<div class="read"><h3><span class="sym">♮</span>Harmony</h3><div class="plainline">What’s already working well</div>';
     hi.forEach(i=>{ html+='<p><b>'+esc(NOTES[i].name)+' · '+scores[i]+'</b><br>'+esc(NOTES[i].hi)+'</p>'; });
@@ -445,34 +445,34 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     lo.forEach(i=>{
       const strong=scores[i]>=75;
       html+='<p><b>'+esc(NOTES[i].name)+' · '+scores[i]+'</b><br>'+
-            (strong ? 'Even your quietest notes are sounding well. This is the one to keep an ear on.' : esc(NOTES[i].lo))+
+            (strong ? 'This is one of your two lowest notes, and it is still a strong score.' : esc(NOTES[i].lo))+
             '<br>'+toolLink(NOTES[i])+'</p>';
     });
     html+='</div></div>'+
       '<div class="place"><h3><span class="sym">♯</span>Placement</h3><div class="plainline">Where to start</div>'+
       '<p class="big">'+
         (pick===null
-          ? 'Start with '+esc(start.name)+', your quietest note. One tool, one week, then listen again.'
+          ? 'You did not choose a note, so we suggest starting with '+esc(start.name)+', your lowest score. Try one tool for a week.'
           : (hi.indexOf(pick)>-1
-              ? 'You asked to start with '+esc(start.name)+'. It is already one of your clearest notes, so you are building on strength. One tool, one week, then listen again.'
-              : 'You asked to start with '+esc(start.name)+'. Start there. One tool, one week, then listen again.'))+
+              ? 'You chose to start with '+esc(start.name)+'. It is already one of your three highest notes, so you will be building on a strength. Try one tool for a week.'
+              : 'You chose to start with '+esc(start.name)+'. Try one tool for a week.'))+
       '</p>'+toolLink(start)+'</div>'+
       '<div class="next">'+
-        '<button class="btn quiet" type="button" id="printBtn">Save or print my chord</button>'+
+        '<button class="btn quiet" type="button" id="printBtn">Save or print my results</button>'+
         '<a class="textlink" href="repertoire.html">Browse the whole Repertoire</a>'+
       '</div>'+
       '<div class="org"><h3>For a whole team</h3>'+
-      '<p class="sum">The Major Chord plays one leader’s notes. To hear a whole leadership team or organization, the Kaya Group brings its own assessments and a facilitated debrief of what they show.</p>'+
+      '<p class="sum">The Major Chord looks at one leader. For a leadership team or a whole organization, the Kaya Group runs its own assessments and takes the team through the results together.</p>'+
       '<a class="btn" href="index.html#enquiry">Start a conversation</a>'+
       '</div>'+
       '<div class="gate">'+
-        '<label for="gateEmail">Clef Notes are short reads from Jan, now in production. Leave your email and the first one comes to you when it’s ready.</label>'+
+        '<label for="gateEmail">Clef Notes are short reads from Jan. The first one is being written now. Leave your email and we will send it to you.</label>'+
         '<div class="gate-row"><input id="gateEmail" type="email" placeholder="you@yourwork.com" autocomplete="email">'+
         '<button class="btn" type="button" id="gateBtn">Add me to the list</button></div>'+
         '<div class="note" id="gateNote" role="status" hidden></div>'+
       '</div>'+
-      '<p class="muted" style="font-size:14.5px; margin-top:30px; max-width:58ch">Play it again in ninety days and hear what has changed.</p>'+
-      '<button class="restart" type="button" id="restartBtn">Play it again now</button>'+
+      '<p class="muted" style="font-size:14.5px; margin-top:30px; max-width:58ch">Come back in ninety days and take it again to see what has changed.</p>'+
+      '<button class="restart" type="button" id="restartBtn">Start again</button>'+
       '</div>';
     body.innerHTML=html;
 
@@ -491,7 +491,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       if(!WT.isEmail(email)){ gNote.textContent="That address doesn’t look complete. Check it and try again."; gNote.hidden=false; gEmail.focus(); return; }
       gBtn.disabled=true;
       const ok=await WT.send({ tool:"Clef Notes sign-up (from The Major Chord)", result:resultLine, email:email });
-      if(ok){ gEmail.value=""; gNote.textContent="You’re on the list. The first Clef Note comes to this address when it’s ready."; }
+      if(ok){ gEmail.value=""; gNote.textContent="You’re on the list. We’ll send the first Clef Note to this address."; }
       else { gBtn.disabled=false; gNote.textContent="That didn’t go through. Check your connection and try again."; }
       gNote.hidden=false;
     }
