@@ -1,0 +1,142 @@
+{
+ "minor": {
+  "order": [
+   "P",
+   "S",
+   "M",
+   "O"
+  ],
+  "mv": {
+   "P": {
+    "nth": "first",
+    "name": "The Peer",
+    "plain": "carrying the final decision",
+    "head": "You make the final decisions.",
+    "flat": "People are careful about what they tell you, so doubts and bad news can reach you late.",
+    "nat": "You are used to thinking a long way ahead and to reading people quickly.",
+    "sharp": "In the decisions only you can make. They go better when you have thought them through with someone who will tell you what they see. Jan does this work with leaders one to one.",
+    "tryit": "Before your next big decision, write down what you know for a fact and what you are assuming. Ask one person you trust to question the assumptions.",
+    "tool": [
+     "The Ladder of Inference",
+     "ladder-of-inference"
+    ]
+   },
+   "S": {
+    "nth": "second",
+    "name": "The Successor",
+    "plain": "stepping into a bigger role",
+    "head": "You are taking over from someone else.",
+    "flat": "It is tempting to prove you are ready when the more useful thing is to keep learning.",
+    "nat": "You still ask questions, and a good handover depends on that.",
+    "sharp": "In learning how the people before you made their decisions, while they are still there to ask.",
+    "tryit": "In your next conversation with an experienced leader, ask how they made one hard decision before you say how you would have made it.",
+    "tool": [
+     "Knower / Learner",
+     "knower-learner"
+    ]
+   },
+   "M": {
+    "nth": "third",
+    "name": "The Squeezed Middle",
+    "plain": "leading through pressure",
+    "head": "You answer to senior leaders and for your team.",
+    "flat": "You may be holding things together on effort alone. Over time that wears people out, or leads them to stop caring.",
+    "nat": "You are close to the work and close to the decisions, which puts you in a good place to improve both.",
+    "sharp": "In turning priorities into work your team can deliver, and in saying early when the two do not match. Jan's first book, (un)Stuck, is being written for leaders in this movement.",
+    "tryit": "This week, agree your top three priorities with your manager. Then tell your team one thing you will stop doing.",
+    "tool": [
+     "Challenges & Demands",
+     "challenges-and-demands"
+    ]
+   },
+   "O": {
+    "nth": "fourth",
+    "name": "The Organization",
+    "plain": "leading a team or organization",
+    "head": "You are responsible for how several teams work together.",
+    "flat": "Changes may be announced with plenty of information and too little attention to how people feel about them, or to what they should do next.",
+    "nat": "You already think about how teams fit together.",
+    "sharp": "In giving several teams a shared picture of how they work together. The Major Chord looks at your own leadership. For a whole team or organization, the Kaya Group has its own assessments.",
+    "tryit": "Pick one change that is under way. Ask three people what they understand about why it is happening, and what they think they should do next.",
+    "tool": [
+     "Leading Through the Turn",
+     "leading-through-the-turn"
+    ]
+   }
+  }
+ },
+ "major": {
+  "notes": [
+   {
+    "r": "i.",
+    "name": "Mental Models",
+    "hi": "You ask before you assume, you look at your own part in what happens, and you check your conclusions before acting.",
+    "lo": "You may be reaching conclusions quickly and acting on them before checking the facts.",
+    "tool": [
+     "The Ladder of Inference",
+     "ladder-of-inference"
+    ]
+   },
+   {
+    "r": "ii.",
+    "name": "Your Part",
+    "hi": "You spend your time on the work only you can do, and your team has room to do theirs.",
+    "lo": "You may be doing work your team could do, which leaves less time for the work only you can do.",
+    "tool": [
+     "Your Part",
+     "your-part"
+    ]
+   },
+   {
+    "r": "iii.",
+    "name": "Trust",
+    "hi": "People rely on your work and your word, and bad news reaches you early.",
+    "lo": "Bad news may be reaching you late, and damaged trust may be going unrepaired.",
+    "tool": [
+     "The Trust Grid",
+     "trust-grid"
+    ]
+   },
+   {
+    "r": "iv.",
+    "name": "Conversations",
+    "hi": "You have the difficult conversations, and feedback moves in both directions.",
+    "lo": "There may be a difficult conversation you are putting off.",
+    "tool": [
+     "The Five Costly Conversations",
+     "five-costly-conversations"
+    ]
+   },
+   {
+    "r": "v.",
+    "name": "Team",
+    "hi": "Your team knows what is needed from it and delivers without relying on you to finish the work.",
+    "lo": "Your team may be unclear about its purpose or about who decides what, and may be relying on you to finish the work.",
+    "tool": [
+     "Need · Plan · Work · Deliver",
+     "need-plan-work-deliver"
+    ]
+   },
+   {
+    "r": "vi.",
+    "name": "Change",
+    "hi": "You give people the reasons, room for their reactions, and a clear next step.",
+    "lo": "People may be getting the facts about a change without enough attention to how they feel or what to do next.",
+    "tool": [
+     "Leading Through the Turn",
+     "leading-through-the-turn"
+    ]
+   },
+   {
+    "r": "vii.",
+    "name": "Wellbeing",
+    "hi": "You have what you need to meet the demands of your work, and you protect your rest.",
+    "lo": "The demands on you may be greater than the resources you have to meet them.",
+    "tool": [
+     "Challenges & Demands",
+     "challenges-and-demands"
+    ]
+   }
+  ]
+ }
+}

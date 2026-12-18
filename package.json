@@ -1,0 +1,9 @@
+{
+  "name": "working-title-site",
+  "private": true,
+  "description": "The Working Title site. The pages are plain files. The one function, api/result-pdf.js, makes result PDFs.",
+  "dependencies": {
+    "@pdf-lib/fontkit": "1.1.1",
+    "pdf-lib": "1.17.1"
+  }
+}
