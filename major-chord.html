@@ -157,6 +157,18 @@ footer a:hover{color:var(--brand)}
 .gate-row{display:flex; gap:12px; flex-wrap:wrap}
 .gate input{flex:1 1 240px; min-width:0; font:inherit; font-size:15px; padding:13px 16px; border:1px solid var(--line); border-radius:0; background:var(--bg); color:var(--ink)}
 .note{font-size:13.5px; color:var(--brand); margin-top:12px}
+.capture{max-width:54ch}
+.capture .tag{font-size:12px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:var(--brand); margin-bottom:14px}
+.capture .q{margin-bottom:12px}
+.capture .cap-sub{color:var(--muted); font-size:16px; margin:0 0 26px; max-width:46ch}
+.capture .gate-row{display:flex; gap:12px; flex-wrap:wrap}
+.capture input[type=email]{flex:1 1 240px; min-width:0; font:inherit; font-size:15px; padding:13px 16px; border:1px solid var(--line); border-radius:0; background:var(--bg); color:var(--ink)}
+.capture .cap-check{display:flex; gap:10px; align-items:flex-start; font-size:14px; color:var(--muted); margin-top:16px; cursor:pointer; max-width:46ch}
+.capture .cap-check input{margin-top:3px; accent-color:var(--brand)}
+.capture .cap-check span{text-wrap:balance}
+.capture .cap-skip{display:block; font-size:14px; margin-top:28px; background:none; border:none; color:var(--muted); cursor:pointer; text-decoration:underline; text-underline-offset:3px; font-family:var(--sans); padding:0}
+.capture .cap-skip:hover{color:var(--brand)}
+.sentline{font-size:14.5px; color:var(--brand); margin:0 0 26px}
 .restart{font-size:14px; margin-top:28px; background:none; border:none; color:var(--muted); cursor:pointer; text-decoration:underline; text-underline-offset:3px; font-family:var(--sans); padding:0}
 @media (prefers-reduced-motion: no-preference){
   .bar i, .track i{transition:width .4s cubic-bezier(.2,0,0,1)}
@@ -224,7 +236,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       <noscript><p>The Major Chord needs JavaScript. Turn it on in your browser to begin.</p></noscript>
     </div>
   </div>
-  <p class="fineprint">Your answers are saved without your name, so the practice can learn what leaders are facing. An email address is kept only if you choose to leave one.</p>
+  <p class="fineprint">Your answers are saved without your name, so the practice can learn what leaders are facing. If you leave your email, we send your result to it and keep the address with your answers.</p>
 </div>
 
 <footer class="site">
@@ -397,14 +409,23 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       const btn=document.createElement("button");
       btn.className="opt"; btn.type="button";
       btn.innerHTML='<i>'+n.r+'</i>'+esc(n.name);
-      btn.addEventListener("click",()=>{ pick=ix; m=8; renderChord(); top(); });
+      btn.addEventListener("click",()=>{ pick=ix; m=8; afterLast(); });
       body.appendChild(btn);
     });
     const foot=document.createElement("div"); foot.className="steps opt-foot";
     foot.innerHTML='<button class="back" type="button" id="skipBtn">I’m not sure. Show me my results</button><button class="back" type="button" id="backBtn">Back a note</button>';
     body.appendChild(foot);
-    document.getElementById("skipBtn").addEventListener("click",()=>{ pick=null; m=8; renderChord(); top(); });
+    document.getElementById("skipBtn").addEventListener("click",()=>{ pick=null; m=8; afterLast(); });
     document.getElementById("backBtn").addEventListener("click",()=>{ m=6; renderNote(); top(); });
+  }
+
+  /* After the last question: ask where to send a copy. The visitor can skip. */
+  let who={email:"",notes:false};
+  function afterLast(){
+    count.textContent="Your results";
+    fill.style.width="100%";
+    WT.askEmail(body,{plural:true}).then(function(a){ who=a; renderChord(); top(); });
+    top();
   }
 
   function scoreAll(){
@@ -428,6 +449,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
 
     let html='<div class="report">'+
       '<h2>Your Major Chord</h2>'+
+      (who.email ? '<p class="sentline">A copy of your results is on its way to '+esc(who.email)+'.</p>' : '')+
       '<p class="lede">These are your scores for the seven notes, out of 100. Treat them as a starting point for your own reflection.</p>'+
       '<ul class="profile">';
     NOTES.forEach((n,i)=>{
@@ -465,12 +487,12 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       '<p class="sum">The Major Chord looks at one leader. For a leadership team or a whole organization, the Kaya Group runs its own assessments and takes the team through the results together.</p>'+
       '<a class="btn" href="index.html#enquiry">Start a conversation</a>'+
       '</div>'+
-      '<div class="gate">'+
+      (who.email&&who.notes ? '' : '<div class="gate">'+
         '<label for="gateEmail">Clef Notes are short reads from Jan. The first one is being written now. Leave your email and we will send it to you.</label>'+
         '<div class="gate-row"><input id="gateEmail" type="email" placeholder="you@yourwork.com" autocomplete="email">'+
         '<button class="btn" type="button" id="gateBtn">Add me to the list</button></div>'+
         '<div class="note" id="gateNote" role="status" hidden></div>'+
-      '</div>'+
+      '</div>')+
       '<p class="muted" style="font-size:14.5px; margin-top:30px; max-width:58ch">Come back in ninety days and take it again to see what has changed.</p>'+
       '<button class="restart" type="button" id="restartBtn">Start again</button>'+
       '</div>';
@@ -481,7 +503,10 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     if(!sent){
       sent=true;
       WT.send({ tool:"The Major Chord", result:resultLine,
-                answers:NOTES.map((n,i)=> n.name+" "+scores[i]+" ["+ans[i].join(",")+"]").join(" | ") });
+                answers:NOTES.map((n,i)=> n.name+" "+scores[i]+" ["+ans[i].join(",")+"]").join(" | "),
+                email:who.email,
+                code:"major:"+scores.join(",")+"|c="+hi.join(",")+"|d="+lo.join(",")+"|s="+(pick===null?"x":pick) });
+      if(who.email && who.notes) WT.send({ tool:"Clef Notes sign-up (from The Major Chord)", result:resultLine, email:who.email });
     }
 
     document.getElementById("printBtn").addEventListener("click",()=>window.print());
@@ -495,10 +520,12 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       else { gBtn.disabled=false; gNote.textContent="That didn’t go through. Check your connection and try again."; }
       gNote.hidden=false;
     }
-    gBtn.addEventListener("click",join);
-    gEmail.addEventListener("keydown",(e)=>{ if(e.key==="Enter"){ e.preventDefault(); join(); } });
+    if(gBtn){
+      gBtn.addEventListener("click",join);
+      gEmail.addEventListener("keydown",(e)=>{ if(e.key==="Enter"){ e.preventDefault(); join(); } });
+    }
     document.getElementById("restartBtn").addEventListener("click",()=>{
-      m=-1; ans=NOTES.map(n=> n.items.map(()=>0)); pick=null; sent=false; renderIntro(); top();
+      m=-1; ans=NOTES.map(n=> n.items.map(()=>0)); pick=null; sent=false; who={email:"",notes:false}; renderIntro(); top();
     });
   }
 
