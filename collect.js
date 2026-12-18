@@ -1,18 +1,20 @@
 /* Where the site's answers go.
    One Google Form collects everything: results from The Minor Chord and The Major Chord,
    Clef Notes sign-ups, and enquiries. The Form's answers land in a Google Sheet.
-   To move it to another Google account: make a copy of the Form in that account, publish it,
-   and paste the new address below in place of this one. The field numbers stay the same in a copy. */
+   The Form, "Working Title: site responses", and its Sheet live in the working-title.org
+   Google account, in the shared drive "Working Title", folder "02 Responses".
+   To point the site at a different Form: publish that Form, open it to anyone with the link,
+   then paste its address and its seven field numbers below. */
 window.WT = {
-  form: "https://docs.google.com/forms/d/e/1FAIpQLSdFEWSAQkRKFzQF_MqCSGEk_wjEdI9wZiHxZ8AUcfAgtvORJg/formResponse",
+  form: "https://docs.google.com/forms/d/e/1FAIpQLScpEBIdniqkInJKhd7soAcrJ0x7kWHuRp4eQJ0ANy6c0yjyug/formResponse",
   fields: {
-    tool: "entry.1385712334",
-    result: "entry.135092232",
-    answers: "entry.2033183593",
-    email: "entry.1689021372",
-    name: "entry.2072883308",
-    organization: "entry.944515090",
-    message: "entry.1040693172"
+    tool: "entry.1489393357",
+    result: "entry.1379384833",
+    answers: "entry.974863110",
+    email: "entry.2109321469",
+    name: "entry.1150568516",
+    organization: "entry.1339636792",
+    message: "entry.464331776"
   },
   /* Sends one row. Resolves true when the row left the browser, false when it could not be sent. */
   send: function (data) {
