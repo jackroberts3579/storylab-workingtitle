@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Working Title</title>
+<title>Working Title · Jan Sipsma</title>
+<meta name="description" content="Working Title is the practice of organizational psychologist Jan Sipsma, published. A free leadership reflection, a longer assessment, and an open library of tools.">
+<meta property="og:title" content="Working Title · Jan Sipsma">
+<meta property="og:description" content="A way of listening. A free leadership reflection, a longer assessment, and an open library of practical tools.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://working-title.org/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,500;1,8..60,300;1,8..60,400&family=Archivo:wght@400;500;600&family=Noto+Music&display=swap">
 <style>
 /* Layout: white-foundation broadsheet — ink, cocoa and brass, engraved notation as the one ornament, no dark ground anywhere. */
@@ -58,7 +63,8 @@ nav.primary{display:flex; gap:26px; flex-wrap:wrap; font-size:14px; font-weight:
 nav.primary a{color:var(--ink)}
 nav.primary a:hover{color:var(--brand); text-decoration:none}
 header.site .btn{padding:11px 20px; font-size:13.5px}
-@media (min-width:900px) and (max-width:1100px){ header.site .wrap{gap:24px} nav.primary{gap:15px} }
+@media (min-width:940px) and (max-width:1180px){ header.site .wrap{gap:16px} nav.primary{gap:11px; font-size:13px} header.site .btn{padding:10px 14px; font-size:13px} .mark .by{margin-left:8px} }
+@media (max-width:939px){ nav.primary{font-size:13.5px; order:3; flex-basis:100%; margin-left:0} header.site .btn{margin-left:auto} header.site .wrap{gap:10px 16px} }
 @media (max-width:899px){ nav.primary{gap:6px 18px} }
 
 /* hero */
@@ -217,6 +223,26 @@ footer a{color:var(--ink)}
 footer a:hover{color:var(--brand)}
 .footbase{display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; font-size:13px;
   border-top:1px solid var(--line); margin-top:52px; padding-top:26px}
+
+/* in production: the one honest label for work that is being made */
+.inprod{display:inline-block; font-family:var(--sans); font-size:10.5px; font-weight:500; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--brand); border:1px solid var(--brass); padding:3px 9px 2px; margin-left:12px; vertical-align:1px; white-space:nowrap}
+.room{grid-template-columns:4.5em 1fr 1.2fr 14em}
+.room .go{justify-self:end}
+@media (max-width:860px){ .room{grid-template-columns:3em 1fr} .room .go{justify-self:start} }
+.room h3 .plain{display:block; font-family:var(--sans); font-size:13px; font-weight:500; letter-spacing:.02em; color:var(--muted); margin-top:8px}
+.scalestrip .lead{flex-basis:100%; font-size:12px; font-weight:500; letter-spacing:.14em; text-transform:uppercase}
+.ret-note{font-size:14.5px; color:var(--muted); margin-top:22px}
+.hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden}
+.btn[disabled]{opacity:.5; cursor:default}
+/* the book */
+.cover.unstuck{justify-content:flex-start; padding:30px 26px 28px; overflow:hidden}
+.cover.unstuck .art{margin:auto -26px 0 0}
+.cover.unstuck .art svg{display:block; width:100%; height:auto}
+.cover.unstuck .title{font-size:60px; line-height:1; margin-top:34px; white-space:nowrap}
+.cover.unstuck .title .un{color:var(--brand); font-style:italic}
+.cover.unstuck .auth{margin-top:14px}
+p, li, dd, .stmt, .q{text-wrap:pretty}
 </style>
 </head>
 <body>
@@ -226,13 +252,13 @@ footer a:hover{color:var(--brand)}
   <div class="wrap">
     <div class="mark">Working Title<span class="by">Jan Sipsma</span></div>
     <nav class="primary">
-      <a href="#notes">Field Notes</a>
-      <a href="#podcasts">Podcasts</a>
-      <a href="#instruments">The Symphony</a>
-      <a href="repertoire.html">The Repertoire</a>
-      <a href="#rooms">The Rooms</a>
-      <a href="#mid">Mid</a>
-      <a href="#jan">Jan</a>
+      <a href="#notes" title="Short reads from Jan. A story, an idea, and one practice to try.">Clef Notes</a>
+      <a href="#podcasts" title="Two podcasts, in production.">Podcasts</a>
+      <a href="#instruments" title="A short leadership reflection, a longer assessment, and a free library of tools.">The Symphony</a>
+      <a href="repertoire.html" title="A free library of practical leadership tools and exercises.">The Repertoire</a>
+      <a href="#movements" title="Four leadership situations. Find the one you are in.">The Movements</a>
+      <a href="#book" title="The first book, in production.">The Book</a>
+      <a href="#jan" title="About Jan Sipsma.">Jan</a>
     </nav>
     <a class="btn" href="#organizations">Work with Jan</a>
   </div>
@@ -242,11 +268,11 @@ footer a:hover{color:var(--brand)}
   <div class="wrap">
     <div class="eyebrow">Organizational psychology, out loud</div>
     <h1>A way of listening.</h1>
-    <p class="lede">Every leader is a working title. And the research is blunt: the highest form of thinking is thinking about your thinking. Jan Sipsma has spent thirty years building exactly that muscle in the rooms where it counts. Boardrooms. Branch networks. School exec teams. He calls the harmony it makes metamusic. All of it lives here. Take what's useful. Teach it onward.</p>
+    <p class="lede">Every leader is a working title. The highest form of thinking is thinking about your thinking. Psychologists call it metacognition. Jan Sipsma has spent thirty years building that muscle in the rooms where it counts. Boardrooms. Branch networks. Global organizations in many industries. A leader who can hear their own thinking hears everyone else more clearly. Jan calls the harmony that follows metamusic. All of it lives here. Take what's useful. Teach it onward.</p>
     <div class="cta-row">
-      <a class="btn" href="https://jminor.storylab.tv" target="_blank" rel="noopener">Find your room</a>
-      <a class="textlink" href="#organizations">For organizations</a>
-      <span class="fine">J Minor is free. Twelve questions. Four minutes.</span>
+      <a class="btn" href="minor-chord.html">Find your movement</a>
+      <a class="textlink" href="#organizations">For your organization</a>
+      <span class="fine">The Minor Chord is a free reflection on your own leadership. Nine questions. Three minutes.</span>
     </div>
     <!-- One engraved bar of 4/4: four quarter notes with the rest on beat three — the brand drawn as correct notation. -->
     <div class="phrase" aria-hidden="true">
@@ -288,8 +314,8 @@ footer a:hover{color:var(--brand)}
 
 <section class="band surface" id="notes" style="padding-top:clamp(56px,7vw,88px)">
   <div class="wrap">
-    <div class="eyebrow">Field Notes</div>
-    <h2>The latest listening.</h2>
+    <div class="eyebrow">Clef Notes <span class="inprod">In production</span></div>
+    <h2>The short version of thirty years of listening.</h2>
     <div class="insights">
       <article class="featured">
         <div class="fig" aria-hidden="true">
@@ -302,10 +328,6 @@ footer a:hover{color:var(--brand)}
               <line x1="86" y1="218" x2="584" y2="218"/>
               <line x1="86" y1="248" x2="584" y2="248"/>
             </g>
-            <g font-family="Archivo, sans-serif" font-size="13" fill="var(--muted)" text-anchor="end">
-              <text x="72" y="252">I</text><text x="72" y="222">II</text><text x="72" y="192">III</text>
-              <text x="72" y="162">IV</text><text x="72" y="132">V</text>
-            </g>
             <g>
               <ellipse cx="360" cy="158" rx="8.4" ry="6.1" transform="rotate(-20 360 158)" fill="var(--ink)"/>
               <line x1="352.3" y1="160.6" x2="352.3" y2="206" stroke="var(--ink)" stroke-width="1.8"/>
@@ -316,14 +338,14 @@ footer a:hover{color:var(--brand)}
               <line x1="480.3" y1="130.6" x2="480.3" y2="176" stroke="var(--brass)" stroke-width="1.8"/>
             </g>
             <g font-family="'Source Serif 4', serif" font-size="21" fill="var(--ink)">
-              <text x="86" y="66" font-style="italic">The conductor stands at four.</text>
-              <text x="86" y="94" font-style="italic">The music is written at five.</text>
+              <text x="86" y="66" font-style="italic">Everyone wants the baton.</text>
+              <text x="86" y="94" font-style="italic">Someone wrote the score.</text>
             </g>
           </svg>
         </div>
-        <h3>The conductor is only a level four</h3>
+        <h3>Who wrote the score?</h3>
         <p>Everyone wants the baton. Nobody asks who wrote the score. What thirty years of org design says about the seat you're in, and the one your organization is quietly holding open.</p>
-        <div class="byline"><b>Jan Sipsma</b> · Field Notes · On altitude</div>
+        <div class="byline"><b>Jan Sipsma</b> · Clef Notes · On composing</div>
       </article>
       <ul class="secondary">
         <li>
@@ -350,15 +372,15 @@ footer a:hover{color:var(--brand)}
     </div>
     <div class="newsletter">
       <div>
-        <h3>Field Notes, in your inbox.</h3>
-        <p>One instrument at a time. A story from a real room, the teaching inside it, one exercise for your week. Free, weekly, built to forward.</p>
+        <h3>Clef Notes, in your inbox.</h3>
+        <p>A story from a real room, the idea inside it, and one practice for your week. Free, and built to forward. The first note is in production. Leave your email and it comes to you when it's ready.</p>
       </div>
       <div>
         <div class="nl-row">
           <input id="nlEmail" type="email" placeholder="you@yourwork.com" autocomplete="email" aria-label="Email address">
-          <button class="btn" type="button" id="nlBtn">Subscribe</button>
+          <button class="btn" type="button" id="nlBtn">Add me to the list</button>
         </div>
-        <div class="nl-note" id="nlNote" hidden>Prototype note — the live build subscribes you and sends the current note.</div>
+        <div class="nl-note" id="nlNote" role="status" hidden></div>
       </div>
     </div>
   </div>
@@ -366,13 +388,13 @@ footer a:hover{color:var(--brand)}
 
 <section class="band" id="podcasts">
   <div class="wrap">
-    <div class="eyebrow">The podcasts</div>
-    <h2>Two shows. Pick your room.</h2>
+    <div class="eyebrow">The podcasts <span class="inprod">In production</span></div>
+    <h2>Two shows. One practice.</h2>
     <div class="shows">
       <div class="show">
         <h3>Between the Beats</h3>
-        <div class="who">The flagship · every room in the house</div>
-        <p>Jan with the people who've carried real weight. What leading actually sounds like when somebody finally listens. Season one plays the four archetypes.</p>
+        <div class="who">The flagship · for every movement</div>
+        <p>Jan with the people who've carried real weight. What leading actually sounds like when somebody finally listens. Season one plays four themes.</p>
         <ul class="eplist">
           <li class="ep">
             <span class="n">I</span>
@@ -398,121 +420,123 @@ footer a:hover{color:var(--brand)}
       </div>
       <div class="show">
         <h3>Unstuck</h3>
-        <div class="who">For the squeezed middle · twenty minutes, one squeeze, one instrument</div>
+        <div class="who">For managers in the middle · twenty minutes, one squeeze, one tool</div>
         <p>You're translating up, absorbing down, and answering for both. This show hands you one tool per episode and gets out of your way. Not today, burnout.</p>
         <ul class="eplist">
           <li class="ep">
             <span class="n">01</span>
             <div><h3>The two exits</h3><p>Burning out, selling out, and the third door nobody shows you.</p></div>
-            <span class="dur">21 min</span>
+            <span class="dur">20 min</span>
           </li>
           <li class="ep">
             <span class="n">02</span>
             <div><h3>Dipping down</h3><p>Why helping is quietly wrecking your team, and what to do with your hands instead.</p></div>
-            <span class="dur">19 min</span>
+            <span class="dur">20 min</span>
           </li>
           <li class="ep">
             <span class="n">03</span>
             <div><h3>The conversation you're dodging</h3><p>Name it, price it, book it inside seven days.</p></div>
-            <span class="dur">22 min</span>
+            <span class="dur">20 min</span>
           </li>
         </ul>
       </div>
     </div>
-    <p class="pod-sub">Fortnightly. Wherever you listen.</p>
+    <p class="pod-sub">Both shows are in production. <a href="#notes">Clef Notes subscribers</a> hear first.</p>
   </div>
 </section>
 
 <section class="band surface" id="instruments">
   <div class="wrap">
     <div class="eyebrow">The Symphony</div>
-    <h2>Two hearings, one open shelf.</h2>
-    <p class="lede">One symphony, two keys. J Minor finds your room in four minutes. J Major hears your whole leadership system. The Repertoire is the sheet music both play from — free, on the open shelf.</p>
+    <h2>Two chords, one open shelf.</h2>
+    <p class="lede">A short leadership reflection, a longer assessment, and a free library of practical tools. The Minor Chord finds your movement in three minutes. The Major Chord plays seven notes of your leadership back to you. The Repertoire is the sheet music both play from, free on the open shelf.</p>
     <div class="instruments">
       <div class="inst">
-        <span class="k">Free · the first hearing</span>
-        <h3>J Minor</h3>
-        <p>Twelve forced choices. Four minutes of thinking about your thinking. It names your room, what the squeeze is costing you, and where your best work happens. The full read lands in your inbox.</p>
-        <div class="meta"><span><b>12</b>questions</span><span><b>4</b>min</span><span><b>4</b>rooms</span></div>
+        <span class="k">Free · leadership reflection</span>
+        <h3>The Minor Chord</h3>
+        <p>Nine either-or questions. Three minutes of thinking about your thinking. It names the movement you're in, what may be getting in the way, and one thing to try this week. Your read shows the moment you finish.</p>
+        <div class="meta"><span><b>9</b>questions</span><span><b>3</b>min</span><span><b>4</b>movements</span></div>
         <div class="foot">
-          <a class="btn" href="https://jminor.storylab.tv" target="_blank" rel="noopener">Play J Minor</a>
-          <span class="muted" style="font-size:13px">Your room travels well on LinkedIn.</span>
+          <a class="btn" href="minor-chord.html">Start the reflection</a>
+          <span class="muted" style="font-size:13px">Free. No sign-up.</span>
         </div>
       </div>
       <div class="inst">
-        <span class="k">For systems · the second hearing</span>
-        <h3>J Major</h3>
-        <p>The one for whole leadership teams. Seven movements, scored per leader, rolled up across the system. It shows you where the music is thin. Then it comes back at ninety days to check.</p>
-        <div class="meta"><span><b>7</b>movements</span><span><b>20–25</b>min per leader</span><span><b>90</b>-day cadence</span></div>
+        <span class="k">Free · leadership assessment</span>
+        <h3>The Major Chord</h3>
+        <p>Twenty-nine statements across seven notes of your leadership. It shows where you're in harmony and where the discord sits, then hands you a tool for each discord. Your chord shows the moment you finish.</p>
+        <div class="meta"><span><b>7</b>notes</span><span><b>29</b>statements</span><span><b>8</b>min</span></div>
         <div class="foot">
-          <a class="btn quiet" href="https://jmajor.storylab.tv" target="_blank" rel="noopener">Play the J Major demo</a>
-          <a class="textlink" href="#organizations">Bring it to your system</a>
+          <a class="btn quiet" href="major-chord.html">Start the assessment</a>
+          <a class="textlink" href="#organizations">For a whole team</a>
         </div>
       </div>
       <div class="inst">
-        <span class="k">Free · the open library</span>
+        <span class="k">Free · tools and exercises</span>
         <h3>The Repertoire</h3>
         <p>The toolbag, open. Thirty years of mental models with the field read and one exercise each. Run them this week. Teach them onward.</p>
-        <div class="meta"><span><b>12</b>instruments</span><span><b>4</b>families</span><span><b>1</b>exercise each</span></div>
+        <div class="meta"><span><b>12</b>tools</span><span><b>4</b>families</span><span><b>1</b>exercise each</span></div>
         <div class="foot">
-          <a class="btn quiet" href="repertoire.html">Open the library</a>
+          <a class="btn quiet" href="repertoire.html">Browse the tools</a>
         </div>
       </div>
     </div>
     <div class="scalestrip">
-      <span><span class="sym">&#x266D;</span><b>Dissonance</b> — what the work is costing</span>
-      <span><span class="sym">&#x266E;</span><b>Harmony</b> — where you already resonate</span>
-      <span><span class="sym">&#x266F;</span><b>Placement</b> — where you contribute most</span>
+      <span class="lead">What both chords listen for</span>
+      <span><span class="sym">&#x266D;</span><b>Discord</b> — what may be getting in the way</span>
+      <span><span class="sym">&#x266E;</span><b>Harmony</b> — what's already working well</span>
+      <span><span class="sym">&#x266F;</span><b>Placement</b> — where you may be able to contribute most</span>
     </div>
   </div>
 </section>
 
-<section class="band" id="rooms">
+<section class="band" id="movements">
   <div class="wrap">
-    <div class="eyebrow">The practice</div>
-    <h2>Four rooms. Every leader is standing in one.</h2>
-    <p class="lede">The Sort finds yours. Each room gets its own film, its notes, its show, and a room made of time.</p>
+    <div class="eyebrow">The Movements</div>
+    <h2>Four movements. Every leader is in one.</h2>
+    <p class="lede">The Minor Chord finds yours. A movement is where you are for now, and all four are open to you. Each has its notes, its show, a film in production, and time set aside for it.</p>
     <div class="roomrows">
       <div class="room">
         <span class="no">01</span>
-        <h3>The Peer</h3>
-        <p class="desc">You carry the whole, and the room goes quiet when you walk in. What you can't buy is an equal. This is a thinking partnership at eye level. Nothing performed.<span class="film">The film: Only a Level Four</span></p>
+        <h3>The Peer<span class="plain">Carrying the final decision</span></h3>
+        <p class="desc">You carry the whole, and the room goes quiet when you walk in. What you can't buy is an equal. This is a thinking partnership with Jan, as equals. Nothing performed.<span class="film">Film in production · Who Wrote the Score</span></p>
         <a class="textlink go" href="#retreats">The Listening Room</a>
       </div>
       <div class="room">
         <span class="no">02</span>
-        <h3>The Successor</h3>
-        <p class="desc">Something real is being handed to you, and everyone is watching how you hold it. The work here is custody: inheriting the judgment underneath the title.<span class="film">The film: The End of the String</span></p>
-        <a class="textlink go" href="#retreats">The Second Chair — 90-day cohort</a>
+        <h3>The Successor<span class="plain">Stepping into a bigger role</span></h3>
+        <p class="desc">Something real is being handed to you, and everyone is watching how you hold it. The work here is custody: inheriting the judgment underneath the title.<span class="film">Film in production · The End of the String</span></p>
+        <a class="textlink go" href="#retreats">The Second Chair</a>
       </div>
       <div class="room">
         <span class="no">03</span>
-        <h3>The Squeezed Middle</h3>
-        <p class="desc">You translate upward, absorb downward, and answer for both. Usually alone. The largest room in the house, and the one this whole practice was tuned for.<span class="film">The film: Between the Beats</span></p>
-        <a class="textlink go" href="#mid">Mid is written for you</a>
+        <h3>The Squeezed Middle<span class="plain">Leading through pressure</span></h3>
+        <p class="desc">You translate upward, absorb downward, and answer for both. Usually alone. The largest movement of the four, and the one this whole practice was tuned for.<span class="film">Film in production · Between the Beats</span></p>
+        <a class="textlink go" href="#book">The book is written for you</a>
       </div>
       <div class="room">
         <span class="no">04</span>
-        <h3>The Organization</h3>
-        <p class="desc">You answer for how a whole system behaves. Systems don't move because a memo asked nicely. J Major shows you where the music is thin.<span class="film">The film: The Music That Outlasts the Musician</span></p>
-        <a class="textlink go" href="https://jmajor.storylab.tv" target="_blank" rel="noopener">Hear J Major</a>
+        <h3>The Organization<span class="plain">Leading a team or organization</span></h3>
+        <p class="desc">You answer for how a whole system behaves. Systems don't move because a memo asked nicely. The Major Chord shows where your own leadership is thin. For the whole system, the Kaya Group brings its own assessments.<span class="film">Film in production · The Music That Outlasts the Musician</span></p>
+        <a class="textlink go" href="major-chord.html">Play The Major Chord</a>
       </div>
       <div class="room framed">
-        <span class="no">05</span>
-        <h3>In framing</h3>
-        <p class="desc">A practice for schools and the people who lead them. The door is built. The room opens when it's ready.</p>
+        <span class="no"></span>
+        <h3>In production</h3>
+        <p class="desc">A practice for schools and the people who lead them. It opens when it's ready.</p>
         <span></span>
       </div>
     </div>
     <div id="retreats" style="margin-top:72px">
-      <div class="eyebrow">Rooms made of time</div>
-      <h2 style="font-size:clamp(28px,3.6vw,42px)">Four retreats, one per room.</h2>
+      <div class="eyebrow">Time set aside <span class="inprod">In production</span></div>
+      <h2 style="font-size:clamp(28px,3.6vw,42px)">Four retreats, one per movement.</h2>
       <div class="retreats">
         <div class="ret"><span class="k">The Peer</span><h3>The Listening Room</h3><p>An executive salon in a quiet place. A handful of peers, no audience, nothing performed.</p></div>
         <div class="ret"><span class="k">The Successor</span><h3>The Second Chair</h3><p>Ninety days of custody work, with the one handing it over in the room.</p></div>
         <div class="ret"><span class="k">The Squeezed Middle</span><h3>The Shared Accounting</h3><p>Three days to put the squeeze on the table and leave with structure where willpower was.</p></div>
-        <div class="ret"><span class="k">The Organization</span><h3>Ensemble</h3><p>The on-site intensive. J Major run, the debrief held, the practices installed.</p></div>
+        <div class="ret"><span class="k">The Organization</span><h3>Ensemble</h3><p>The on-site intensive. The team assessment run, the debrief held, the practices installed.</p></div>
       </div>
+      <p class="ret-note">Dates, length and cost for each retreat are in production. <a href="#enquiry">Ask where one stands</a>.</p>
     </div>
   </div>
 </section>
@@ -523,18 +547,18 @@ footer a:hover{color:var(--brand)}
     <h2>What the practice runs inside systems.</h2>
     <div class="services">
       <div class="svc">
-        <h3><span class="k">Diagnostic</span>J Major — the second hearing</h3>
-        <p>Your leadership system, heard as one band. Scored per leader, rolled up by team, region, and tenure. Facilitated debrief. Re-listening at ninety days.</p>
-        <a class="textlink" href="https://jmajor.storylab.tv" target="_blank" rel="noopener">See the instrument</a>
+        <h3><span class="k">Diagnostic</span>The team assessment</h3>
+        <p>Your leadership team, heard as one band. The Major Chord plays one leader's notes. For a whole team or organization, the Kaya Group brings its own assessments and a facilitated debrief of what they show.</p>
+        <a class="textlink" href="#enquiry">Start a conversation</a>
       </div>
       <div class="svc">
         <h3><span class="k">Programme</span>Being A Well Being</h3>
-        <p>The wellbeing programme behind J Major's seventh movement. Eight dimensions, risk-banded, delivered by trained facilitators, accredited for professional development.</p>
+        <p>The wellbeing programme behind The Major Chord's seventh note. Seven dimensions, risk-banded, delivered by trained facilitators, accredited for professional development.</p>
         <a class="textlink" href="#enquiry">Start a conversation</a>
       </div>
       <div class="svc">
         <h3><span class="k">Workshops</span>The Smart Series</h3>
-        <p>Short-form, high-dose teaching. Smart about conversations, recruitment, personality, planning, delegation. One room, one instrument, one working day.</p>
+        <p>Short-form, high-dose teaching. Smart about conversations, recruitment, personality, planning, delegation. One room, one tool, one working day.</p>
         <a class="textlink" href="#enquiry">Start a conversation</a>
       </div>
       <div class="svc">
@@ -546,7 +570,7 @@ footer a:hover{color:var(--brand)}
     <div class="enquiry" id="enquiry">
       <div class="side">
         <h3>Tell us what you're hearing.</h3>
-        <p>Two or three sentences is plenty. It goes straight to the practice through the Kaya Group. You'll hear back inside two working days.</p>
+        <p>Two or three sentences is plenty. It goes to Jan's practice at the Kaya Group.</p>
       </div>
       <form class="enq" id="enqForm">
         <div>
@@ -565,8 +589,9 @@ footer a:hover{color:var(--brand)}
           <label for="enqMsg">What are you hearing?</label>
           <textarea id="enqMsg"></textarea>
         </div>
-        <div><button class="btn" type="submit">Send the enquiry</button></div>
-        <div class="enq-note" id="enqNote" hidden>Received — the practice replies within two working days. (Prototype note: the live build routes this to the Kaya Group.)</div>
+        <div class="hp" aria-hidden="true"><label for="enqSite">Leave this empty</label><input id="enqSite" type="text" tabindex="-1" autocomplete="off"></div>
+        <div><button class="btn" type="submit" id="enqBtn">Send the enquiry</button></div>
+        <div class="enq-note" id="enqNote" role="status" hidden></div>
       </form>
     </div>
   </div>
@@ -576,12 +601,12 @@ footer a:hover{color:var(--brand)}
   <div class="wrap">
     <div class="eyebrow">The manifesto</div>
     <h2>Eight tenets.</h2>
-    <p class="lede" style="font-size:17.5px; max-width:58ch">One idea runs under all eight. The highest form of thinking is thinking about your thinking. Jan builds that muscle in every room of the house. Metamusic is what it sounds like when it works: harmony, made of metacognition.</p>
+    <p class="lede" style="font-size:17.5px; max-width:58ch">One idea runs under all eight. The highest form of thinking is thinking about your thinking. Jan builds that muscle in every movement. Metamusic is what it sounds like when it works: harmony, made of metacognition.</p>
     <div class="tenets">
       <div class="tenet"><span class="n">i.</span><p>There is music beneath the music.</p></div>
       <div class="tenet"><span class="n">ii.</span><p>The read comes before the evidence.</p></div>
       <div class="tenet"><span class="n">iii.</span><p>The story lives between the noise.</p></div>
-      <div class="tenet"><span class="n">iv.</span><p>Conducting is a level, not the summit.</p></div>
+      <div class="tenet"><span class="n">iv.</span><p>After conducting comes composing.</p></div>
       <div class="tenet"><span class="n">v.</span><p>Ideals are carried together, or not at all.</p></div>
       <div class="tenet"><span class="n">vi.</span><p>Custody is the transfer of judgment, not of title.</p></div>
       <div class="tenet"><span class="n">vii.</span><p>Placement is an act of love.</p></div>
@@ -590,42 +615,55 @@ footer a:hover{color:var(--brand)}
   </div>
 </section>
 
-<section class="band surface" id="mid">
+<section class="band surface" id="book">
   <div class="wrap">
     <div class="midgrid">
       <div>
-        <div class="eyebrow">The book</div>
+        <div class="eyebrow">The book <span class="inprod">In production</span></div>
         <h2>The books go to the corner office. The weight stays in the middle.</h2>
-        <p class="lede"><i>Mid</i> is the book for the people carrying the squeeze. Thirty years of frameworks, field stories and practice, written for the manager between strategy and reality. Every chapter: one story from a real room, the teaching inside it, one practice to run this week.</p>
+        <p class="lede"><i>(un)Stuck</i> is the book for the people carrying the squeeze. Thirty years of frameworks, field stories and practice, written for the manager between strategy and reality. Every chapter has one story from a real room, the teaching inside it, and one practice to run this week.</p>
         <ul class="spine">
           <li><span class="mv">Overture</span><span>The Space Between — the paradox named</span></li>
-          <li><span class="mv">First movement</span><span>The Squeeze — hearing the dissonance</span></li>
-          <li><span class="mv">Second movement</span><span>The Instruments — what the middle can play</span></li>
-          <li><span class="mv">Third movement</span><span>The Custody — what the middle is for</span></li>
+          <li><span class="mv">Part one</span><span>The Squeeze — hearing the discord</span></li>
+          <li><span class="mv">Part two</span><span>The Instruments — what the middle can play</span></li>
+          <li><span class="mv">Part three</span><span>The Custody — what the middle is for</span></li>
           <li><span class="mv">Coda</span><span>Between the Beats — the music beneath the music</span></li>
         </ul>
-        <p class="muted" style="font-size:14.5px; margin-top:18px">Excerpts land first in Field Notes. Subscribers read ahead of the shelf.</p>
+        <p class="muted" style="font-size:14.5px; margin-top:18px"><i>(un)Stuck</i> is its working title. Excerpts land first in Clef Notes. Subscribers read ahead of the shelf.</p>
       </div>
-      <div class="cover" aria-label="Mid — book cover comp">
-        <div class="bt">BETWEEN THE BEATS™</div>
-        <div>
-          <div class="title">Mid</div>
-          <div class="staff" aria-hidden="true">
-            <svg viewBox="0 0 240 48">
-              <g stroke="#D9D4C8" stroke-width="1">
-                <line x1="0" y1="8" x2="240" y2="8"/>
-                <line x1="0" y1="16" x2="240" y2="16"/>
-                <line x1="0" y1="24" x2="240" y2="24"/>
-                <line x1="0" y1="32" x2="240" y2="32"/>
-                <line x1="0" y1="40" x2="240" y2="40"/>
-              </g>
-              <text x="104" y="34" font-family="Noto Music" font-size="32" fill="#A87320">&#x1D13D;</text>
-              <line x1="228" y1="8" x2="228" y2="40" stroke="#22211E" stroke-width="1.2"/>
-              <rect x="234" y="8" width="4" height="32" fill="#22211E"/>
-            </svg>
-          </div>
-          <div class="auth">a book for the squeezed middle<br><b>Jan Sipsma</b></div>
+      <div class="cover unstuck" role="img" aria-label="Book cover. (un)Stuck, a book for the squeezed middle, by Jan Sipsma.">
+        <div class="bt">WORKING TITLE</div>
+        <!-- One bar caught between repeat signs, played again and again. Then the phrase gets out, climbs, and runs off the page. -->
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 12 219 100">
+            <g stroke="#D9D4C8" stroke-width="1">
+              <line x1="0" y1="36" x2="219" y2="36"/><line x1="0" y1="48" x2="219" y2="48"/><line x1="0" y1="60" x2="219" y2="60"/><line x1="0" y1="72" x2="219" y2="72"/><line x1="0" y1="84" x2="219" y2="84"/>
+            </g>
+            <!-- start repeat -->
+            <rect x="0" y="36" width="4.5" height="48" fill="#22211E"/>
+            <line x1="8.6" y1="36" x2="8.6" y2="84" stroke="#22211E" stroke-width="1.3"/>
+            <circle cx="14.4" cy="54" r="2.3" fill="#22211E"/><circle cx="14.4" cy="66" r="2.3" fill="#22211E"/>
+            <!-- the stuck bar: the same note, three times -->
+            <g fill="#22211E" stroke="#22211E">
+              <ellipse cx="31" cy="72" rx="7" ry="5.1" transform="rotate(-20 31 72)" stroke="none"/><line x1="37.4" y1="69.8" x2="37.4" y2="30" stroke-width="1.5"/>
+              <ellipse cx="52" cy="72" rx="7" ry="5.1" transform="rotate(-20 52 72)" stroke="none"/><line x1="58.4" y1="69.8" x2="58.4" y2="30" stroke-width="1.5"/>
+              <ellipse cx="73" cy="72" rx="7" ry="5.1" transform="rotate(-20 73 72)" stroke="none"/><line x1="79.4" y1="69.8" x2="79.4" y2="30" stroke-width="1.5"/>
+            </g>
+            <!-- end repeat -->
+            <circle cx="90.6" cy="54" r="2.3" fill="#22211E"/><circle cx="90.6" cy="66" r="2.3" fill="#22211E"/>
+            <line x1="96.4" y1="36" x2="96.4" y2="84" stroke="#22211E" stroke-width="1.3"/>
+            <rect x="100.5" y="36" width="4.5" height="48" fill="#22211E"/>
+            <!-- unstuck: the phrase leaves the bar and climbs -->
+            <g fill="#A87320" stroke="#A87320">
+              <ellipse cx="124" cy="66" rx="7" ry="5.1" transform="rotate(-20 124 66)" stroke="none"/><line x1="130.4" y1="63.8" x2="130.4" y2="24" stroke-width="1.5"/>
+              <ellipse cx="149" cy="60" rx="7" ry="5.1" transform="rotate(-20 149 60)" stroke="none"/><line x1="142.6" y1="62.2" x2="142.6" y2="102" stroke-width="1.5"/>
+              <ellipse cx="174" cy="54" rx="7" ry="5.1" transform="rotate(-20 174 54)" stroke="none"/><line x1="167.6" y1="56.2" x2="167.6" y2="96" stroke-width="1.5"/>
+              <ellipse cx="199" cy="48" rx="7" ry="5.1" transform="rotate(-20 199 48)" stroke="none"/><line x1="192.6" y1="50.2" x2="192.6" y2="90" stroke-width="1.5"/>
+            </g>
+          </svg>
         </div>
+        <div class="title"><span class="un">(un)</span>Stuck</div>
+        <div class="auth">a book for the squeezed middle<br><b>Jan Sipsma</b></div>
       </div>
     </div>
   </div>
@@ -633,9 +671,9 @@ footer a:hover{color:var(--brand)}
 
 <section class="band jan" id="jan">
   <div class="wrap">
-    <blockquote><span class="qm">“</span>Can you replicate this on others?<span class="qm">”</span></blockquote>
+    <blockquote><span class="qm">“</span>Can you replicate this for others?<span class="qm">”</span></blockquote>
     <div class="attr">— the question that started all of this</div>
-    <p class="bio"><b>Jan Sipsma</b> is an organizational psychologist. Thirty years inside leadership systems: boardrooms, branch networks, school executive teams. He listens for what the org chart can't say, and he teaches leaders to think about their thinking. The rest follows. Working Title is that practice, published. The instruments, the rooms, the notes, the shows, the book.</p>
+    <p class="bio"><b>Jan Sipsma</b> is an organizational psychologist. Thirty years inside leadership systems: boardrooms, branch networks, global organizations in many industries. He listens for what the org chart can't say, and he teaches leaders to think about their thinking. The rest follows. Working Title is that practice, published. The chords, the movements, the notes, the shows, the book.</p>
   </div>
 </section>
 
@@ -649,42 +687,76 @@ footer a:hover{color:var(--brand)}
       <div>
         <h4>Listen</h4>
         <ul>
-          <li><a href="#notes">Field Notes</a></li>
+          <li><a href="#notes">Clef Notes</a></li>
           <li><a href="#podcasts">Between the Beats</a></li>
           <li><a href="#podcasts">Unstuck</a></li>
-          <li><a href="#mid">Mid — the book</a></li>
+          <li><a href="#book">(un)Stuck, the book</a></li>
         </ul>
       </div>
       <div>
         <h4>The Symphony</h4>
         <ul>
-          <li><a href="https://jminor.storylab.tv" target="_blank" rel="noopener">J Minor — the first hearing</a></li>
-          <li><a href="https://jmajor.storylab.tv" target="_blank" rel="noopener">J Major — the second hearing</a></li>
-          <li><a href="repertoire.html">The Repertoire</a></li>
+          <li><a href="minor-chord.html">The Minor Chord · reflection</a></li>
+          <li><a href="major-chord.html">The Major Chord · assessment</a></li>
+          <li><a href="repertoire.html">The Repertoire · tools</a></li>
         </ul>
       </div>
       <div>
         <h4>Work with Jan</h4>
         <ul>
           <li><a href="#organizations">For organizations</a></li>
-          <li><a href="#rooms">The rooms</a></li>
+          <li><a href="#movements">The movements</a></li>
           <li><a href="#enquiry">Enquiries</a></li>
         </ul>
       </div>
     </div>
     <div class="footbase">
       <span>Working Title · Jan Sipsma · Kaya Group</span>
-      <span>prototype</span>
+      <span><a href="repertoire.html#credits">Sources and credits</a></span>
     </div>
   </div>
 </footer>
 
+<script src="collect.js"></script>
 <script>
 (function(){
-  const nlBtn=document.getElementById("nlBtn");
-  if(nlBtn){ nlBtn.addEventListener("click",()=>{ document.getElementById("nlNote").hidden=false; }); }
-  const f=document.getElementById("enqForm");
-  if(f){ f.addEventListener("submit",(e)=>{ e.preventDefault(); document.getElementById("enqNote").hidden=false; }); }
+  function say(el, text){ el.textContent = text; el.hidden = false; }
+
+  /* Clef Notes sign-up */
+  const nlBtn = document.getElementById("nlBtn"), nlEmail = document.getElementById("nlEmail"), nlNote = document.getElementById("nlNote");
+  async function signUp(){
+    const email = nlEmail.value.trim();
+    if(!WT.isEmail(email)){ say(nlNote, "That address doesn't look complete. Check it and try again."); nlEmail.focus(); return; }
+    nlBtn.disabled = true;
+    const sent = await WT.send({ tool: "Clef Notes sign-up", email: email });
+    if(sent){ nlEmail.value = ""; say(nlNote, "You're on the list. The first Clef Note comes to this address when it's ready."); }
+    else { nlBtn.disabled = false; say(nlNote, "That didn't go through. Check your connection and try again."); }
+  }
+  if(nlBtn){
+    nlBtn.addEventListener("click", signUp);
+    nlEmail.addEventListener("keydown", (e)=>{ if(e.key === "Enter"){ e.preventDefault(); signUp(); } });
+  }
+
+  /* Enquiry */
+  const f = document.getElementById("enqForm");
+  if(f){
+    const note = document.getElementById("enqNote"), btn = document.getElementById("enqBtn");
+    f.addEventListener("submit", async (e)=>{
+      e.preventDefault();
+      const name = document.getElementById("enqName").value.trim(),
+            org = document.getElementById("enqOrg").value.trim(),
+            email = document.getElementById("enqEmail").value.trim(),
+            msg = document.getElementById("enqMsg").value.trim();
+      if(!WT.isEmail(email)){ say(note, "Add an email address so the practice can write back."); document.getElementById("enqEmail").focus(); return; }
+      if(!msg){ say(note, "Add a sentence or two on what you're hearing."); document.getElementById("enqMsg").focus(); return; }
+      if(document.getElementById("enqSite").value){ f.reset(); say(note, "Sent. Your note is with the practice at the Kaya Group."); return; }
+      btn.disabled = true;
+      const sent = await WT.send({ tool: "Enquiry", name: name, organization: org, email: email, message: msg });
+      if(sent){ f.reset(); say(note, "Sent. Your note is with the practice at the Kaya Group."); }
+      else { say(note, "That didn't go through. Check your connection and try again."); }
+      btn.disabled = false;
+    });
+  }
 })();
 </script>
 
