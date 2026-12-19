@@ -236,12 +236,10 @@ footer a:hover{color:var(--brand)}
 .hp{position:absolute; left:-9999px; width:1px; height:1px; overflow:hidden}
 .btn[disabled]{opacity:.5; cursor:default}
 /* the book */
-.cover.unstuck{justify-content:flex-start; padding:30px 26px 28px; overflow:hidden}
-.cover.unstuck .art{margin:auto -26px 0 0}
-.cover.unstuck .art svg{display:block; width:100%; height:auto}
-.cover.unstuck .title{font-size:60px; line-height:1; margin-top:34px; white-space:nowrap}
-.cover.unstuck .title .un{color:var(--brand); font-style:italic}
-.cover.unstuck .auth{margin-top:14px}
+.cover.unstuck{padding:0; background:#fff; overflow:hidden}
+.cover.unstuck svg{display:block; width:100%; height:100%}
+@font-face{font-family:"WT Cover Groove"; font-display:block; src:url(data:font/woff2;base64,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) format("woff2")}
+@font-face{font-family:"WT Cover Caps"; font-display:block; src:url(data:font/woff2;base64,d09GMgABAAAAAAVsAA8AAAAACfwAAAUUAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbgUQcKgZgP1NUQVRAAGwRCAqHJIYNATYCJAM6CyAABCAFhDwHIBtACFGUME4+wM+CnIw3laDXLlGr9R61zerf8kO4OXmdTK/dlHj+//f731z7nPsVM0umicjooplfyaSfsNHpDKKFCtFDsiSRNzK3i6WfKBqPaBTzfBHr1MxoieHx2r9jtUVqF2h8Cf0PwM556JjpInE4rMOF4HRmEXmLtCjrtCiw6YBKoz7BnqpE9/Rg/Cq6TZ1QxF8eXTAHUJoYxLhxMWlaBFO26ILOrw4PgHzA+CZA6vD+yLovuCZAgJB1RSlT9ojoeZy0TD5YYkoaR5u6oAUg+yA4YQM2KObRE3qOaBJOKYMOcko0LZBIWsLV9OPg3obGp7X45l6vUm5gWNLH8UTOU28dqnKBMwR/pfyvAT9lz/Gy/y3AxPF8RaBfRFexASxiQmEJCFtAM7wvg4CZ27IP4kW3AIjK4AZAhCSzoNCwBCxYAnEdYJEUWNmgYmpu7+TiWzYjsYEgTjKCIKx+g3tm3ZpFC+bNFsBhQNYQng8wclhnKiOUAKQfkJQOMF4gWoKgPB9iPB+WkpKWnJREhpiWiRlOIkuAHCF7N9jRFrL2KLx+HUWUceMGXHTt2jUAplAZm1DhOsCnb8BFWygUDB5dvQonwQl0qBpPuYIigYkhVFjoF6PBNIsTbJ8AuULW2BBP5mID27mRqWQiiDMeSuSG8AIJ64lgKoUtItiOYJ3LrLFERTduoDKuX4f2ga91dulFtkIhgBXazpJxY6dk1lk3ucp1VwGVymYF6VdhEghFAaaIjXCfFNeCaOf8Ptdv265Dd8dO63RssEXWV0H6LZuJa1oOtlpht10BTUDb7tqtNcpu8oSrPGTPVol776WAyLli06OoVns3IKSHA5/5zumW2mVOno66ZRlWDjoBUsa2ApHah2a5uIuooIaop2gYnxgiji1z1CtLtwLmcKs35VXAu6sXRGKMcsU3R91007I0XEmo55/zmpG4ru/V/Z0n5Jjb98ta8Go1xC6OOuYXCYLteEM5NZKyf5s0hRjTHF4cKaS3iVIO9/5R6ZBq7zrj7J1J0UoPTOoOstjJzbXZ6A6OxZoKKmmJsnoghP7HaYspAqv5DjHKOmGsLV5XaCTx9tT6RmySAvYaGlp5dxG/6AnNIVdjvmRDZz8ZHatIBX0/zlK7KzR8eGM2OhZhDn0ta4cmEz/HxMiTFDOuXEOvcAXw8OHx/fD7xw9B2HyndCudMsfym+UiXJr8ghyaIsLgqHsaHtBlIyE5llKkj86Sbtx12Q6RS+EwMshPbbEw8PX+xF8v0LywhEhJhI+pR0uDHa4WC30f788C9TSmNP1LsBOkxMNYNNWjed4jkhJLKdpLb0U77rbkQJBLYTc0yFcLBOXs2dPniBul+pdo4x8BfH39h4LvH9oe/r/6f87Ym3FlgDEFwqtBNz5NQfj7b4po7jOvflg1yOY6tko8cEm/OfXbpe17BD2x1lO7bal6S+ohzaXJAmqLCRqI+a5BXYWsPb0Jpj2eyumTeI8FscoXlHk+geakP+h2hRcMVoVAH7Mj/gxhKrMg5vkEBnPyAjl2/kvnWGwJl0Ii85V1tXtY9kCRQuaBgCEJkGVrFp9MwSHsFy6LShCuwTEVUGRaXJ4yes3QZ0vY02odEoVqfYDVxLEYWui4QN/arEXU4uMN0va7reyb40aY9xc6hqurqa2to+/k7GSpv4ZS06bBqz4D5aiRL8GRyxUxZipvuz7bC70peAp4YmFyYw5S1wrXSAt/gHsd0gA=) format("woff2")}
 p, li, dd, .stmt, .q{text-wrap:pretty}
 </style>
 </head>
@@ -619,38 +617,42 @@ p, li, dd, .stmt, .q{text-wrap:pretty}
         <p class="muted" style="font-size:14.5px; margin-top:18px"><i>(un)Stuck</i> is the working title. The book is being written now, and excerpts will appear first in Clef Notes.</p>
       </div>
       <div class="cover unstuck" role="img" aria-label="Book cover. (un)Stuck, a book for the squeezed middle, by Jan Sipsma.">
-        <div class="bt">WORKING TITLE</div>
-        <!-- One bar caught between repeat signs, played again and again. Then the phrase gets out, climbs, and runs off the page. -->
-        <div class="art" aria-hidden="true">
-          <svg viewBox="0 12 219 100">
-            <g stroke="#D9D4C8" stroke-width="1">
-              <line x1="0" y1="36" x2="219" y2="36"/><line x1="0" y1="48" x2="219" y2="48"/><line x1="0" y1="60" x2="219" y2="60"/><line x1="0" y1="72" x2="219" y2="72"/><line x1="0" y1="84" x2="219" y2="84"/>
-            </g>
-            <!-- start repeat -->
-            <rect x="0" y="36" width="4.5" height="48" fill="#22211E"/>
-            <line x1="8.6" y1="36" x2="8.6" y2="84" stroke="#22211E" stroke-width="1.3"/>
-            <circle cx="14.4" cy="54" r="2.3" fill="#22211E"/><circle cx="14.4" cy="66" r="2.3" fill="#22211E"/>
-            <!-- the stuck bar: the same note, three times -->
-            <g fill="#22211E" stroke="#22211E">
-              <ellipse cx="31" cy="72" rx="7" ry="5.1" transform="rotate(-20 31 72)" stroke="none"/><line x1="37.4" y1="69.8" x2="37.4" y2="30" stroke-width="1.5"/>
-              <ellipse cx="52" cy="72" rx="7" ry="5.1" transform="rotate(-20 52 72)" stroke="none"/><line x1="58.4" y1="69.8" x2="58.4" y2="30" stroke-width="1.5"/>
-              <ellipse cx="73" cy="72" rx="7" ry="5.1" transform="rotate(-20 73 72)" stroke="none"/><line x1="79.4" y1="69.8" x2="79.4" y2="30" stroke-width="1.5"/>
-            </g>
-            <!-- end repeat -->
-            <circle cx="90.6" cy="54" r="2.3" fill="#22211E"/><circle cx="90.6" cy="66" r="2.3" fill="#22211E"/>
-            <line x1="96.4" y1="36" x2="96.4" y2="84" stroke="#22211E" stroke-width="1.3"/>
-            <rect x="100.5" y="36" width="4.5" height="48" fill="#22211E"/>
-            <!-- unstuck: the phrase leaves the bar and climbs -->
-            <g fill="#A87320" stroke="#A87320">
-              <ellipse cx="124" cy="66" rx="7" ry="5.1" transform="rotate(-20 124 66)" stroke="none"/><line x1="130.4" y1="63.8" x2="130.4" y2="24" stroke-width="1.5"/>
-              <ellipse cx="149" cy="60" rx="7" ry="5.1" transform="rotate(-20 149 60)" stroke="none"/><line x1="142.6" y1="62.2" x2="142.6" y2="102" stroke-width="1.5"/>
-              <ellipse cx="174" cy="54" rx="7" ry="5.1" transform="rotate(-20 174 54)" stroke="none"/><line x1="167.6" y1="56.2" x2="167.6" y2="96" stroke-width="1.5"/>
-              <ellipse cx="199" cy="48" rx="7" ry="5.1" transform="rotate(-20 199 48)" stroke="none"/><line x1="192.6" y1="50.2" x2="192.6" y2="90" stroke-width="1.5"/>
-            </g>
-          </svg>
-        </div>
-        <div class="title"><span class="un">(un)</span>Stuck</div>
-        <div class="auth">a book for the squeezed middle<br><b>Jan Sipsma</b></div>
+        <!-- A record with the needle caught on a scratch. One groove repeats the word stuck. -->
+        <svg viewBox="0 0 600 900" aria-hidden="true">
+<defs>
+  <clipPath id="bkclip"><circle cx="300" cy="532" r="226"/></clipPath>
+  <filter id="bksh" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+  <path id="bkring" d="M435.4,601.0 A152,152 0 1 1 164.6,463.0 A152,152 0 1 1 435.4,601.0"/>
+</defs>
+<rect width="600" height="900" fill="#FFFFFF"/>
+<text x="44" y="146" font-family="'WT Cover Groove'" font-size="131" fill="#E3261A">(UN)</text>
+<text x="44" y="274" font-family="'WT Cover Groove'" font-size="131" fill="#111111">STUCK</text>
+<circle cx="300" cy="548" r="222" fill="#000000" opacity=".30" filter="url(#bksh)"/>
+<circle cx="300" cy="532" r="226" fill="#0E0E0F"/>
+<circle cx="300" cy="532" r="96" fill="none" stroke="#3A3A3D" stroke-width="1"/><circle cx="300" cy="532" r="100" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="104" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="108" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="112" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="116" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="120" fill="none" stroke="#3A3A3D" stroke-width="1"/><circle cx="300" cy="532" r="124" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="128" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="132" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="136" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="140" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="164" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="168" fill="none" stroke="#3A3A3D" stroke-width="1"/><circle cx="300" cy="532" r="172" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="176" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="180" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="184" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="188" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="192" fill="none" stroke="#3A3A3D" stroke-width="1"/><circle cx="300" cy="532" r="196" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="200" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="204" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="208" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="212" fill="none" stroke="#232325" stroke-width="1"/><circle cx="300" cy="532" r="216" fill="none" stroke="#3A3A3D" stroke-width="1"/><circle cx="300" cy="532" r="220" fill="none" stroke="#232325" stroke-width="1"/>
+<g clip-path="url(#bkclip)" fill="#FFFFFF" opacity=".07">
+  <path d="M300,532 L-40,350 L10,270 Z"/><path d="M300,532 L640,714 L590,794 Z"/>
+</g>
+<text font-family="'Archivo'" font-weight="600" font-size="14.5" fill="#A7A7A7" letter-spacing="5.2" word-spacing="9"><textPath href="#bkring" startOffset="2">STUCK STUCK STUCK STUCK STUCK STUCK STUCK STUCK STUCK STUCK STUCK</textPath></text>
+<path d="M389.1,577.4 L417.4,583.0 L444.6,579.0 L479.0,582.6 L513.2,577.3" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" opacity=".9"/>
+<circle cx="300" cy="532" r="78" fill="#E3261A"/>
+<circle cx="300" cy="532" r="68" fill="none" stroke="#7A0E08" stroke-width="1.2" opacity=".55"/>
+<text x="300" y="510" text-anchor="middle" font-family="'WT Cover Caps'" font-size="36" fill="#FFFFFF" letter-spacing=".6">(UN)STUCK</text>
+<text x="300" y="572" text-anchor="middle" font-family="'Archivo'" font-weight="600" font-size="10.5" fill="#FFFFFF" letter-spacing="3">JAN SIPSMA</text>
+<circle cx="300" cy="532" r="8" fill="#FFFFFF"/>
+<g stroke-linecap="round">
+  <line x1="526.8" y1="326.0" x2="537.3" y2="293.7" stroke="#111111" stroke-width="22"/>
+  <line x1="526.8" y1="326.0" x2="444.6" y2="579.0" stroke="#8C8C8C" stroke-width="9"/>
+</g>
+<circle cx="526.8" cy="326.0" r="23" fill="#111111"/><circle cx="526.8" cy="326.0" r="9" fill="#8C8C8C"/>
+<g transform="translate(444.6,579.0) rotate(-72.0)">
+  <rect x="-30" y="-15" width="60" height="30" rx="5" fill="#E3261A"/>
+  <rect x="-30" y="-15" width="13" height="30" rx="4" fill="#FFFFFF" opacity=".9"/>
+</g>
+<rect x="268" y="780" width="64" height="4" fill="#E3261A"/>
+<text x="300" y="812" text-anchor="middle" font-family="'Archivo'" font-weight="600" font-size="16" fill="#111111" letter-spacing="4.2">A BOOK FOR THE SQUEEZED MIDDLE</text>
+<text x="300" y="868" text-anchor="middle" font-family="'WT Cover Caps'" font-size="56" fill="#111111" letter-spacing="2.4">JAN SIPSMA</text>
+        </svg>
       </div>
     </div>
   </div>
