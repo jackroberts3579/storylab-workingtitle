@@ -253,7 +253,7 @@ async function makePdf(code) {
   const bytes = fontBytes(), fonts = {};
   for (const k in bytes) fonts[k] = await pdf.embedFont(bytes[k], { subset: true });
   const toolName = res.tool === 'minor' ? 'The Minor Chord' : 'The Major Chord';
-  pdf.setTitle('Your result from ' + toolName); pdf.setAuthor('Working Title'); pdf.setCreator('working-title.org'); pdf.setProducer('working-title.org');
+  pdf.setTitle('Your ' + (res.tool === 'minor' ? 'result' : 'results') + ' from ' + toolName); pdf.setAuthor('Working Title'); pdf.setCreator('working-title.org'); pdf.setProducer('working-title.org');
   const s = new Sheet(pdf, fonts, toolName);
   if (res.tool === 'minor') drawMinor(s, res); else drawMajor(s, res);
   s.finish();

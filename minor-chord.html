@@ -118,6 +118,18 @@ footer a:hover{color:var(--brand)}
 .gate-row{display:flex; gap:12px; flex-wrap:wrap}
 .gate input{flex:1 1 240px; min-width:0; font:inherit; font-size:15px; padding:13px 16px; border:1px solid var(--line); border-radius:0; background:var(--bg); color:var(--ink)}
 .note{font-size:13.5px; color:var(--brand); margin-top:12px}
+.capture{max-width:54ch}
+.capture .tag{font-size:12px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:var(--brand); margin-bottom:14px}
+.capture .q{margin-bottom:12px}
+.capture .cap-sub{color:var(--muted); font-size:16px; margin:0 0 26px; max-width:46ch}
+.capture .gate-row{display:flex; gap:12px; flex-wrap:wrap}
+.capture input[type=email]{flex:1 1 240px; min-width:0; font:inherit; font-size:15px; padding:13px 16px; border:1px solid var(--line); border-radius:0; background:var(--bg); color:var(--ink)}
+.capture .cap-check{display:flex; gap:10px; align-items:flex-start; font-size:14px; color:var(--muted); margin-top:16px; cursor:pointer; max-width:46ch}
+.capture .cap-check input{margin-top:3px; accent-color:var(--brand)}
+.capture .cap-check span{text-wrap:balance}
+.capture .cap-skip{display:block; font-size:14px; margin-top:28px; background:none; border:none; color:var(--muted); cursor:pointer; text-decoration:underline; text-underline-offset:3px; font-family:var(--sans); padding:0}
+.capture .cap-skip:hover{color:var(--brand)}
+.sentline{font-size:14.5px; color:var(--brand); margin:0 0 26px}
 .sharebox{margin-top:30px; background:var(--surface); border:1px solid var(--line); padding:22px 24px}
 .sharebox h4{font-family:var(--sans); font-size:12px; letter-spacing:.14em; text-transform:uppercase; font-weight:500; color:var(--muted); margin-bottom:12px}
 .sharebox .line{font-family:var(--serif); font-style:italic; font-size:17px; margin-bottom:16px; max-width:52ch}
@@ -186,7 +198,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       <noscript><p>The Minor Chord needs JavaScript. Turn it on in your browser to begin.</p></noscript>
     </div>
   </div>
-  <p class="fineprint">Your answers are saved without your name, so the practice can learn what leaders are facing. An email address is kept only if you choose to leave one.</p>
+  <p class="fineprint">Your answers are saved without your name, so the practice can learn what leaders are facing. If you leave your email, we send your result to it and keep the address with your answers.</p>
 </div>
 
 <footer class="site">
@@ -301,7 +313,17 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
   function pad(n){return (n<10?"0":"")+n;}
   function cap(s){return s.charAt(0).toUpperCase()+s.slice(1);}
 
-  function step(choice){ picks[i]=choice; i++; if(i<N) renderQ(); else renderResult(); }
+  function step(choice){ picks[i]=choice; i++; if(i<N) renderQ(); else afterLast(); }
+
+  /* After the last question: ask where to send a copy. The visitor can skip. */
+  let who={email:"",notes:false};
+  function afterLast(){
+    if(!tally().winners.length){ renderResult(); return; }
+    count.textContent="Your result";
+    fill.style.width="100%";
+    WT.askEmail(body,{plural:false}).then(function(a){ who=a; renderResult(); });
+    shell.scrollIntoView({block:"start"});
+  }
 
   function renderQ(){
     count.textContent=pad(i+1)+" / "+pad(N);
@@ -362,6 +384,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     }
 
     let html='<div class="result">';
+    if(who.email) html+='<p class="sentline">A copy of your result is on its way to '+esc(who.email)+'.</p>';
     let shareLine;
     if(w.length===1){
       html+=block(w[0]);
@@ -387,12 +410,12 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
         '<a class="textlink" href="major-chord.html">Take The Major Chord next</a>'+
         '<a class="textlink" href="index.html#movements">Read all four movements</a>'+
       '</div>'+
-      '<div class="gate">'+
+      (who.email&&who.notes ? '' : '<div class="gate">'+
         '<label for="gateEmail">Clef Notes are short reads from Jan. The first one is being written now. Leave your email and we will send it to you.</label>'+
         '<div class="gate-row"><input id="gateEmail" type="email" placeholder="you@yourwork.com" autocomplete="email">'+
         '<button class="btn" type="button" id="gateBtn">Add me to the list</button></div>'+
         '<div class="note" id="gateNote" role="status" hidden></div>'+
-      '</div>'+
+      '</div>')+
       '<div class="sharebox">'+
         '<h4>Share your result</h4>'+
         '<div class="line" id="shareLine">“'+esc(shareLine)+'”</div>'+
@@ -408,7 +431,9 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     if(!sent){
       sent=true;
       WT.send({ tool:"The Minor Chord", result:resultName,
-                answers:picks.map((p,ix)=>(ix+1)+":"+(p||"skip")).join(" ") });
+                answers:picks.map((p,ix)=>(ix+1)+":"+(p||"skip")).join(" "),
+                email:who.email, code:"minor:"+w.join("+") });
+      if(who.email && who.notes) WT.send({ tool:"Clef Notes sign-up (from The Minor Chord)", result:resultName, email:who.email });
     }
 
     document.getElementById("printBtn").addEventListener("click",()=>window.print());
@@ -423,8 +448,10 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
       else { gBtn.disabled=false; gNote.textContent="That didn’t go through. Check your connection and try again."; }
       gNote.hidden=false;
     }
-    gBtn.addEventListener("click",join);
-    gEmail.addEventListener("keydown",(e)=>{ if(e.key==="Enter"){ e.preventDefault(); join(); } });
+    if(gBtn){
+      gBtn.addEventListener("click",join);
+      gEmail.addEventListener("keydown",(e)=>{ if(e.key==="Enter"){ e.preventDefault(); join(); } });
+    }
 
     document.getElementById("shareBtn").addEventListener("click",()=>{
       const done=()=>{ document.getElementById("shareNote").hidden=false; };
@@ -440,7 +467,7 @@ p, li, .stmt, .mvt-sub, .opt{text-wrap:pretty}
     document.getElementById("restartBtn").addEventListener("click",restart);
   }
 
-  function restart(){ i=0; picks=[]; sent=false; renderQ(); shell.scrollIntoView({block:"start"}); }
+  function restart(){ i=0; picks=[]; sent=false; who={email:"",notes:false}; renderQ(); shell.scrollIntoView({block:"start"}); }
 
   renderQ();
 })();
